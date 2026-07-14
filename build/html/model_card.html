@@ -550,6 +550,9 @@ document.addEventListener("DOMContentLoaded", function() {
 </ul>
 </li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#avaliacao">Avaliação</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#utilizacao-prevista">Utilização Prevista</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#utilizacoes-fora-do-ambito">Utilizações Fora do Âmbito</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#consideracoes-eticas-e-riscos">Considerações Éticas e Riscos</a></li>
 </ul>
             </nav>
         </div>
@@ -583,7 +586,7 @@ outros dados curados especificamente em português europeu. O treino foi
 realizado em duas fases: pré-treino e pós-treino. O pós-treino aplicou
 técnicas de <em>Supervised Fine-Tuning</em> (SFT) e <em>Preference Tuning</em> (usando
 <em>Direct Preference Optimization</em>, DPO).</p>
-<p>O modelo está disponível no <a class="reference external" href="https://huggingface.co/amalia-llm/AMALIA-9B-0626-DPO">HuggingFace</a>.</p>
+<p>O modelo está disponível no <a class="reference external" href="https://huggingface.co/amalia-llm/AMALIA-9B-0626-DPO">HuggingFace</a> desde o dia 1 de Julho de 2026.</p>
 </section>
 <section id="detalhes-de-treino">
 <h2>Detalhes de Treino<a class="headerlink" href="#detalhes-de-treino" title="Link to this heading">#</a></h2>
@@ -675,6 +678,7 @@ geradas em parte pelo próprio AMALIA-SFT. Foram ainda usados os dados:</p>
 <li><p>Um dataset de segurança especifico para o contexto cultural
 português.</p></li>
 </ul>
+<p>A data de corte dos dados de treino foi Junho de 2024.</p>
 </section>
 <section id="processo-de-treino">
 <h3>Processo de Treino<a class="headerlink" href="#processo-de-treino" title="Link to this heading">#</a></h3>
@@ -719,6 +723,49 @@ Mede a compreensão de eventos históricos e culturais de Portugal sob uma persp
 <p>Adicionalmente, vários <em>benchmarks</em> de referência foram traduzidos de inglês para português europeu recorrendo a um modelo de tradução dedicado.</p>
 <p>Para garantir avaliações reproduzíveis, o processo de avaliação utiliza a framework <a class="reference external" href="https://github.com/EleutherAI/lm-evaluation-harness">LLM Evaluation Harness</a> com código e tarefas customizadas disponível no <a class="reference external" href="https://github.com/Amalia-LLM/amalia-lm-eval">GitHub</a>.</p>
 <p>Os resultados demonstram que, no ecossistema de modelos totalmente abertos (<em>fully open-source</em>), o AMALIA posiciona-se entre os <strong>modelos de referência</strong> para o português europeu, apresentando um desempenho ao nível do estado da arte. Em termos de segurança, o AMALIA encontra-se <strong>alinhado</strong> com os padrões e práticas de segurança observados nos modelos de referência atuais.</p>
+</section>
+<section id="utilizacao-prevista">
+<h2>Utilização Prevista<a class="headerlink" href="#utilizacao-prevista" title="Link to this heading">#</a></h2>
+<p>O AMALIA processa, compreende e gera texto em linguagem natural. Destina-se a ser um modelo de linguagem aberto e de uso geral para o <strong>Português Europeu (pt-PT)</strong>.
+O AMALIA pode ser acedido, utilizado e sujeito a <em>fine-tuning</em> por qualquer pessoa ou entidade, mas é importante ter em conta as suas capacidades e limitações. A utilização do modelo deve sempre respeitar os princípios de utilização responsável de IA, a legislação aplicável e as boas práticas de proteção de dados.</p>
+<p>As suas principais utilizações previstas incluem:</p>
+<ul class="simple">
+<li><p><strong>Assistência de formato curto e seguimento de instruções</strong> em Português Europeu: resposta a perguntas, sumarização, redação, reescrita, tradução e geração de texto em geral.</p></li>
+<li><p><strong>Aplicações de investigação e educação</strong> focadas na língua e cultura portuguesas, incluindo investigação em <em>NLP (Natural Language Processing)</em> em língua portuguesa e o estudo específico do Português Europeu.</p></li>
+<li><p><strong>Um modelo base para desenvolvimento a jusante (*downstream*)</strong>. Dada a sua disponibilização aberta, o AMALIA destina-se a ser sujeito a <em>fine-tuning</em>, adaptado e desenvolvido por outros programadores e investigadores, por exemplo, em aplicações do setor público e de IA soberana.</p></li>
+</ul>
+<p>As aplicações do AMALIA em qualquer destas áreas são esperadas e desejáveis, mas devem seguir as orientações e recomendações presentes neste cartão de modelo (<em>model card</em>). Além disso, recomendamos que qualquer aplicação que utilize o AMALIA considere a inclusão de bases de conhecimento adequadas aos casos de uso pretendidos.
+A responsabilidade por quaisquer resultados e consequências de aplicações do AMALIA recai exclusivamente sobre os autores dessas mesmas aplicações.</p>
+<p>O modelo destina-se especificamente ao <strong>Português Europeu</strong>. Embora lide com outras variantes do português até certo ponto, é otimizado e curado para pt-PT e não deve ser assumido como equivalente entre variantes.</p>
+</section>
+<section id="utilizacoes-fora-do-ambito">
+<h2>Utilizações Fora do Âmbito<a class="headerlink" href="#utilizacoes-fora-do-ambito" title="Link to this heading">#</a></h2>
+<p>As seguintes utilizações estão fora do âmbito para o qual o AMALIA foi concebido ou validado:</p>
+<ul class="simple">
+<li><p><strong>Tomada de decisões de alto risco, não supervisionadas, sem supervisão humana qualificada</strong>. O AMALIA não deve ser utilizado como uma autoridade de tomada de decisão em domínios onde os erros acarretem consequências graves, sem um humano qualificado no processo.</p></li>
+<li><p><strong>Utilização como fonte única de verdade factual</strong>. O modelo pode alucinar. Os resultados devem ser verificados antes da sua utilização em qualquer contexto que exija factualidade. O AMALIA foi treinado para suportar a geração aumentada por recuperação (RAG), pelo que fundamentar as respostas em documentos de origem recuperados é a abordagem recomendada para tarefas factuais ou intensivas em conhecimento. Ainda assim, os resultados devem ser verificados em qualquer contexto de criticidade factual.</p></li>
+<li><p><strong>Línguas e contextos culturais que não o português e o inglês.</strong></p></li>
+<li><p><strong>Dependência de garantias de segurança</strong>. O ajuste de segurança reduz, mas não elimina, resultados prejudiciais, tóxicos ou tendenciosos; o modelo não deve ser implementado em ambientes que assumam que é totalmente seguro por defeito. Em vez disso, <strong>os programadores devem empregar salvaguardas (*guardrails*) e mecanismos de segurança adequados, adaptados à sua aplicação, e garantir o registo e a rastreabilidade</strong>.</p></li>
+<li><p><strong>Geração de conteúdo prejudicial, tóxico ou ilícito</strong>. O AMALIA não deve ser utilizado para produzir intencionalmente conteúdo que seja prejudicial, abusivo, discriminatório ou que viole direitos, incluindo discurso de ódio, assédio ou material que explore ou coloque indivíduos em perigo.</p></li>
+<li><p><strong>Implementação em produção sem avaliação adicional</strong>. Como modelo aberto, o AMALIA deve ser submetido a testes específicos para a tarefa e para o domínio antes de ser implementado em qualquer sistema de produção.</p></li>
+<li><p><strong>Utilizações que violem a legislação aplicável</strong>. O AMALIA não deve ser implementado de formas que entrem em conflito com o Regulamento da IA da UE (<em>EU AI Act</em>), o Regulamento Geral sobre a Proteção de Dados (RGPD) ou outros quadros legais aplicáveis. Isto inclui práticas de IA proibidas ao abrigo do Regulamento da IA, nomeadamente todas as <a class="reference external" href="https://artificialintelligenceact.eu/annex/3/">aplicações de alto risco</a> que não tenham sido submetidas à avaliação de conformidade exigida, e qualquer processamento de dados pessoais sem uma base legal válida.</p></li>
+</ul>
+</section>
+<section id="consideracoes-eticas-e-riscos">
+<h2>Considerações Éticas e Riscos<a class="headerlink" href="#consideracoes-eticas-e-riscos" title="Link to this heading">#</a></h2>
+<p>O desenvolvimento de grandes modelos de linguagem levanta várias preocupações éticas. Ao disponibilizar o AMALIA como um modelo aberto para o Português Europeu, o consórcio considerou o seguinte:</p>
+<ul class="simple">
+<li><p><strong>Viés e equidade</strong>. Os modelos de linguagem treinados em textos do mundo real em larga escala refletem os vieses socioculturais presentes no seu material de treino. O modelo também é explicitamente direcionado para o Português Europeu, e o seu tratamento da distinção pt-PT/pt-BR é, em si mesmo, uma consideração de equidade que o consórcio trata como uma dimensão de avaliação de primeira linha.</p></li>
+<li><p><strong>Desinformação e uso indevido</strong>. Como qualquer LLM, o AMALIA pode produzir texto que seja falso, enganador ou prejudicial. Os programadores que desenvolvam sobre o AMALIA são encorajados a comunicar estas limitações aos utilizadores finais e a fornecer mecanismos para a denúncia de usos indevidos.</p></li>
+<li><p><strong>Transparência e responsabilização</strong>. Este cartão documenta os dados de treino do modelo, o processo de treino e as utilizações previstas e fora do âmbito, para que os programadores e investigadores possam tomar decisões informadas. A disponibilização aberta do AMALIA destina-se a tornar a tecnologia linguística do Português Europeu acessível à comunidade mais ampla de investigadores e programadores.</p></li>
+</ul>
+<p><strong>Riscos identificados e mitigações:</strong></p>
+<ul class="simple">
+<li><p><strong>Geração de conteúdo prejudicial</strong>. O pós-treino do AMALIA incluiu dados de segurança tanto na fase de SFT como na de DPO, e a fase de DPO visa explicitamente a redução da toxicidade e de resultados prejudiciais. Estas medidas reduzem, mas não eliminam o risco; os programadores a jusante devem adicionar as suas próprias salvaguardas de segurança de conteúdo adequadas ao seu produto e caso de uso.</p></li>
+<li><p><strong>Uso indevido para fins maliciosos</strong>. O consórcio fornece documentação sobre a utilização prevista e as limitações do modelo, e encoraja os programadores que constroem sobre o AMALIA a estabelecerem os seus próprios mecanismos para que os utilizadores possam denunciar usos indevidos nas suas aplicações.</p></li>
+<li><p><strong>Perpetuação de vieses</strong>. A monitorização contínua, através de métricas de avaliação e revisão humana, e a utilização de técnicas de mitigação de viés durante o treino, <em>fine-tuning</em> e adaptação a jusante, foram encorajadas para limitar o reforço de vieses existentes.</p></li>
+<li><p><strong>Entradas adversariais e injeção de *prompts*</strong>. As aplicações construídas sobre o AMALIA podem ser vulneráveis a injeções de <em>prompts</em> e outras entradas adversariais. Os programadores devem aplicar validação de entradas e filtragem de saídas adequadas ao seu contexto de implementação.</p></li>
+</ul>
 </section>
 </section>
 
@@ -776,6 +823,9 @@ Mede a compreensão de eventos históricos e culturais de Portugal sob uma persp
 </ul>
 </li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#avaliacao">Avaliação</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#utilizacao-prevista">Utilização Prevista</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#utilizacoes-fora-do-ambito">Utilizações Fora do Âmbito</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#consideracoes-eticas-e-riscos">Considerações Éticas e Riscos</a></li>
 </ul>
   </nav></div>
 
