@@ -27,18 +27,18 @@
   </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="_static/styles/theme.css?digest=8878045cc6db502f8baf" rel="stylesheet" />
-<link href="_static/styles/pydata-sphinx-theme.css?digest=8878045cc6db502f8baf" rel="stylesheet" />
+  <link href="_static/styles/theme.css?digest=90905a2f556bf617f1a9" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=90905a2f556bf617f1a9" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=8f2a1f02" />
-    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=4418a689" />
     <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
   
   <!-- So that users can add custom icons -->
-  <script src="_static/scripts/fontawesome.js?digest=8878045cc6db502f8baf"></script>
+  <script defer src="_static/scripts/fontawesome.js?digest=90905a2f556bf617f1a9"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=8878045cc6db502f8baf" />
-<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=8878045cc6db502f8baf" />
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=90905a2f556bf617f1a9" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=90905a2f556bf617f1a9" />
 
     <script src="_static/documentation_options.js?v=9eb32ce0"></script>
     <script src="_static/doctools.js?v=fd6eb6e6"></script>
@@ -47,29 +47,36 @@
     <script src="_static/copybutton.js?v=f281be69"></script>
     <script src="_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'rag';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <script defer="defer" src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/js/brands.min.js"></script>
     <link rel="icon" href="_static/favicon.png"/>
     <link rel="index" title="Index" href="genindex.html" />
     <link rel="search" title="Search" href="search.html" />
-    <link rel="next" title="Ficha do Modelo" href="model_card.html" />
+    <link rel="next" title="Utilização de Ferramentas" href="tools.html" />
     <link rel="prev" title="Introdução" href="intro.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
   <meta name="docsearch:version" content="" />
+  
+    
+    <script src="_static/searchtools.js"></script>
+    <script src="_static/language_data.js"></script>
+    <script src="searchindex.js"></script>
+  
   </head>
-  
-  
-  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
-
+  <body data-default-mode="">
   
   
   <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
   
   <div id="pst-scroll-pixel-helper"></div>
   
   <button type="button" class="btn rounded-pill" id="pst-back-to-top">
     <i class="fa-solid fa-arrow-up"></i>Back to top</button>
-
+  
+  
+  
   
   <dialog id="pst-search-dialog">
     
@@ -95,7 +102,51 @@
 </div>
 
   
-    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
     </header>
   
 
@@ -150,8 +201,7 @@
           
           
           
-          <a href="https://github.com/AMALIA-LLM" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i>
-            <span class="sr-only">GitHub</span></a>
+          <a href="https://github.com/AMALIA-LLM" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
         </li>
         <li class="nav-item">
           
@@ -162,8 +212,7 @@
           
           
           
-          <a href="https://huggingface.co/amalia-llm" title="HuggingFace" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-hugging-face fa-lg" aria-hidden="true"></i>
-            <span class="sr-only">HuggingFace</span></a>
+          <a href="https://huggingface.co/amalia-llm" title="HuggingFace" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-hugging-face fa-lg" aria-hidden="true"></i><span class="visually-hidden">HuggingFace</span></a>
         </li>
 </ul></div>
         <div class="sidebar-primary-item">
@@ -178,6 +227,7 @@
         <ul class="current nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="intro.html">Introdução</a></li>
 <li class="toctree-l1 current active"><a class="current reference internal" href="#">Construir Aplicações RAG</a></li>
+<li class="toctree-l1"><a class="reference internal" href="tools.html">Utilização de Ferramentas</a></li>
 <li class="toctree-l1"><a class="reference internal" href="model_card.html">Ficha do Modelo</a></li>
 <li class="toctree-l1"><a class="reference internal" href="multimodal_model_card.html">Ficha do Modelo Multimodal</a></li>
 </ul>
@@ -509,11 +559,18 @@ document.addEventListener("DOMContentLoaded", function() {
 
 
 
-<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
-  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
-  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
-  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
-</button>
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+  </ul>
+</div>
 
 
 <button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
@@ -541,7 +598,7 @@ document.addEventListener("DOMContentLoaded", function() {
                 <h2> Contents </h2>
             </div>
             <nav aria-label="Page">
-                <ul class="visible nav section-nav flex-column">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#indexacao-e-pesquisa-de-documentos">Indexação e Pesquisa de Documentos</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#implementacao-do-fluxo-de-rag">Implementação do Fluxo de RAG</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#seguranca">Segurança</a></li>
@@ -593,9 +650,9 @@ o <a class="reference external" href="https://huggingface.co/BAAI/bge-m3">BGE-M3
 Estes podem ser usados como no exemplo:</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">sentence_transformers</span><span class="w"> </span><span class="kn">import</span> <span class="n">SentenceTransformer</span>
 
-<span class="n">docs</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&quot;A capital de Portugal é Lisboa.&quot;</span><span class="p">,</span><span class="s2">&quot;A capital de Espanha é Madrid.&quot;</span><span class="p">]</span>
+<span class="n">docs</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"A capital de Portugal é Lisboa."</span><span class="p">,</span><span class="s2">"A capital de Espanha é Madrid."</span><span class="p">]</span>
 
-<span class="n">model</span> <span class="o">=</span> <span class="n">SentenceTransformer</span><span class="p">(</span><span class="s2">&quot;Qwen/Qwen3-Embedding-0.6B&quot;</span><span class="p">)</span>
+<span class="n">model</span> <span class="o">=</span> <span class="n">SentenceTransformer</span><span class="p">(</span><span class="s2">"Qwen/Qwen3-Embedding-0.6B"</span><span class="p">)</span>
 <span class="n">embeddings</span> <span class="o">=</span> <span class="n">model</span><span class="o">.</span><span class="n">encode</span><span class="p">(</span><span class="n">docs</span><span class="p">)</span>
 </pre></div>
 </div>
@@ -604,16 +661,16 @@ base de dados OpenSearch e interagir com os seus índices da forma:</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">opensearchpy</span><span class="w"> </span><span class="kn">import</span> <span class="n">OpenSearch</span>
 
 <span class="n">client</span> <span class="o">=</span> <span class="n">OpenSearch</span><span class="p">(</span>
-    <span class="n">hosts</span> <span class="o">=</span> <span class="p">[{</span><span class="s1">&#39;host&#39;</span><span class="p">:</span> <span class="n">host</span><span class="p">,</span> <span class="s1">&#39;port&#39;</span><span class="p">:</span> <span class="n">port</span><span class="p">}],</span>
+    <span class="n">hosts</span> <span class="o">=</span> <span class="p">[{</span><span class="s1">'host'</span><span class="p">:</span> <span class="n">host</span><span class="p">,</span> <span class="s1">'port'</span><span class="p">:</span> <span class="n">port</span><span class="p">}],</span>
     <span class="n">http_compress</span> <span class="o">=</span> <span class="kc">True</span><span class="p">,</span>
     <span class="n">http_auth</span> <span class="o">=</span> <span class="p">(</span><span class="n">user</span><span class="p">,</span> <span class="n">password</span><span class="p">),</span>
     <span class="n">use_ssl</span> <span class="o">=</span> <span class="kc">True</span><span class="p">,</span>
-    <span class="n">url_prefix</span> <span class="o">=</span> <span class="s1">&#39;prefix&#39;</span><span class="p">,</span>
+    <span class="n">url_prefix</span> <span class="o">=</span> <span class="s1">'prefix'</span><span class="p">,</span>
     <span class="n">verify_certs</span> <span class="o">=</span> <span class="kc">False</span><span class="p">,</span>
     <span class="n">ssl_assert_hostname</span> <span class="o">=</span> <span class="kc">False</span><span class="p">,</span>
     <span class="n">ssl_show_warn</span> <span class="o">=</span> <span class="kc">False</span>
 <span class="p">)</span>
-<span class="n">index_name</span> <span class="o">=</span> <span class="s1">&#39;data_index&#39;</span>
+<span class="n">index_name</span> <span class="o">=</span> <span class="s1">'data_index'</span>
 <span class="n">client</span><span class="o">.</span><span class="n">indices</span><span class="o">.</span><span class="n">open</span><span class="p">(</span><span class="n">index</span> <span class="o">=</span> <span class="n">index_name</span><span class="p">)</span>
 </pre></div>
 </div>
@@ -626,43 +683,43 @@ ser úteis de incluir na resposta final apresentada ao utilizador.</p>
 com o tipo correspondente. A <a class="reference external" href="https://docs.opensearch.org/latest/mappings/supported-field-types/index/">documentação do OpenSearch</a>
 explica cada tipo em detalhe. Um exemplo simples de criação de um índice é o seguinte:</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">index_body</span> <span class="o">=</span> <span class="p">{</span>
-   <span class="s2">&quot;settings&quot;</span><span class="p">:{</span>
-      <span class="s2">&quot;index&quot;</span><span class="p">:{</span>
-         <span class="s2">&quot;number_of_replicas&quot;</span><span class="p">:</span><span class="mi">0</span><span class="p">,</span>
-         <span class="s2">&quot;number_of_shards&quot;</span><span class="p">:</span><span class="mi">4</span><span class="p">,</span>
-         <span class="s2">&quot;refresh_interval&quot;</span><span class="p">:</span><span class="s2">&quot;-1&quot;</span><span class="p">,</span>
-         <span class="s2">&quot;knn&quot;</span><span class="p">:</span><span class="s2">&quot;true&quot;</span>
+   <span class="s2">"settings"</span><span class="p">:{</span>
+      <span class="s2">"index"</span><span class="p">:{</span>
+         <span class="s2">"number_of_replicas"</span><span class="p">:</span><span class="mi">0</span><span class="p">,</span>
+         <span class="s2">"number_of_shards"</span><span class="p">:</span><span class="mi">4</span><span class="p">,</span>
+         <span class="s2">"refresh_interval"</span><span class="p">:</span><span class="s2">"-1"</span><span class="p">,</span>
+         <span class="s2">"knn"</span><span class="p">:</span><span class="s2">"true"</span>
       <span class="p">}</span>
    <span class="p">},</span>
-   <span class="s2">&quot;mappings&quot;</span><span class="p">:{</span>
-      <span class="s2">&quot;dynamic&quot;</span><span class="p">:</span> <span class="s2">&quot;true&quot;</span><span class="p">,</span>
-      <span class="s2">&quot;properties&quot;</span><span class="p">:{</span>
-         <span class="s2">&quot;id&quot;</span><span class="p">:{</span>
-            <span class="s2">&quot;type&quot;</span><span class="p">:</span><span class="s2">&quot;keyword&quot;</span>
+   <span class="s2">"mappings"</span><span class="p">:{</span>
+      <span class="s2">"dynamic"</span><span class="p">:</span> <span class="s2">"true"</span><span class="p">,</span>
+      <span class="s2">"properties"</span><span class="p">:{</span>
+         <span class="s2">"id"</span><span class="p">:{</span>
+            <span class="s2">"type"</span><span class="p">:</span><span class="s2">"keyword"</span>
          <span class="p">},</span>
-         <span class="s2">&quot;title&quot;</span><span class="p">:{</span>
-            <span class="s2">&quot;type&quot;</span><span class="p">:</span><span class="s2">&quot;text&quot;</span><span class="p">,</span>
-            <span class="s2">&quot;analyzer&quot;</span><span class="p">:</span><span class="s2">&quot;standard&quot;</span><span class="p">,</span>
-            <span class="s2">&quot;similarity&quot;</span><span class="p">:</span><span class="s2">&quot;BM25&quot;</span>
+         <span class="s2">"title"</span><span class="p">:{</span>
+            <span class="s2">"type"</span><span class="p">:</span><span class="s2">"text"</span><span class="p">,</span>
+            <span class="s2">"analyzer"</span><span class="p">:</span><span class="s2">"standard"</span><span class="p">,</span>
+            <span class="s2">"similarity"</span><span class="p">:</span><span class="s2">"BM25"</span>
          <span class="p">},</span>
-         <span class="s2">&quot;url&quot;</span><span class="p">:{</span>
-            <span class="s2">&quot;type&quot;</span><span class="p">:</span><span class="s2">&quot;keyword&quot;</span>
+         <span class="s2">"url"</span><span class="p">:{</span>
+            <span class="s2">"type"</span><span class="p">:</span><span class="s2">"keyword"</span>
          <span class="p">},</span>
-         <span class="s2">&quot;text&quot;</span><span class="p">:{</span>
-            <span class="s2">&quot;type&quot;</span><span class="p">:</span><span class="s2">&quot;text&quot;</span><span class="p">,</span>
-            <span class="s2">&quot;analyzer&quot;</span><span class="p">:</span><span class="s2">&quot;standard&quot;</span><span class="p">,</span>
-            <span class="s2">&quot;similarity&quot;</span><span class="p">:</span><span class="s2">&quot;BM25&quot;</span>
+         <span class="s2">"text"</span><span class="p">:{</span>
+            <span class="s2">"type"</span><span class="p">:</span><span class="s2">"text"</span><span class="p">,</span>
+            <span class="s2">"analyzer"</span><span class="p">:</span><span class="s2">"standard"</span><span class="p">,</span>
+            <span class="s2">"similarity"</span><span class="p">:</span><span class="s2">"BM25"</span>
          <span class="p">},</span>
-         <span class="s2">&quot;embeddings&quot;</span><span class="p">:{</span>
-            <span class="s2">&quot;type&quot;</span><span class="p">:</span><span class="s2">&quot;knn_vector&quot;</span><span class="p">,</span>
-            <span class="s2">&quot;dimension&quot;</span><span class="p">:</span> <span class="mi">768</span><span class="p">,</span>
-            <span class="s2">&quot;method&quot;</span><span class="p">:{</span>
-               <span class="s2">&quot;name&quot;</span><span class="p">:</span><span class="s2">&quot;hnsw&quot;</span><span class="p">,</span>
-               <span class="s2">&quot;space_type&quot;</span><span class="p">:</span><span class="s2">&quot;cosinesimil&quot;</span><span class="p">,</span>
-               <span class="s2">&quot;engine&quot;</span><span class="p">:</span><span class="s2">&quot;faiss&quot;</span><span class="p">,</span>
-               <span class="s2">&quot;parameters&quot;</span><span class="p">:{</span>
-                  <span class="s2">&quot;ef_construction&quot;</span><span class="p">:</span><span class="mi">256</span><span class="p">,</span>
-                  <span class="s2">&quot;m&quot;</span><span class="p">:</span><span class="mi">48</span>
+         <span class="s2">"embeddings"</span><span class="p">:{</span>
+            <span class="s2">"type"</span><span class="p">:</span><span class="s2">"knn_vector"</span><span class="p">,</span>
+            <span class="s2">"dimension"</span><span class="p">:</span> <span class="mi">768</span><span class="p">,</span>
+            <span class="s2">"method"</span><span class="p">:{</span>
+               <span class="s2">"name"</span><span class="p">:</span><span class="s2">"hnsw"</span><span class="p">,</span>
+               <span class="s2">"space_type"</span><span class="p">:</span><span class="s2">"cosinesimil"</span><span class="p">,</span>
+               <span class="s2">"engine"</span><span class="p">:</span><span class="s2">"faiss"</span><span class="p">,</span>
+               <span class="s2">"parameters"</span><span class="p">:{</span>
+                  <span class="s2">"ef_construction"</span><span class="p">:</span><span class="mi">256</span><span class="p">,</span>
+                  <span class="s2">"m"</span><span class="p">:</span><span class="mi">48</span>
                <span class="p">}</span>
             <span class="p">}</span>
          <span class="p">}</span>
@@ -678,26 +735,26 @@ vários documentos de uma vez. O exemplo abaixo mostra como enviar os
 documentos para o OpenSearch em conjuntos de 500, tendo estes sido
 previamente processados e formatados em <code class="docutils literal notranslate"><span class="pre">documents</span></code>.</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">action</span><span class="o">=</span><span class="p">{</span>
-    <span class="s2">&quot;index&quot;</span><span class="p">:</span> <span class="p">{</span>
-        <span class="s2">&quot;_index&quot;</span><span class="p">:</span> <span class="n">index_name</span>
+    <span class="s2">"index"</span><span class="p">:</span> <span class="p">{</span>
+        <span class="s2">"_index"</span><span class="p">:</span> <span class="n">index_name</span>
     <span class="p">}</span>
 <span class="p">}</span>
 
 <span class="k">def</span><span class="w"> </span><span class="nf">payload_constructor</span><span class="p">(</span><span class="n">data</span><span class="p">,</span> <span class="n">start_id</span><span class="p">,</span> <span class="n">action</span><span class="p">):</span>
-    <span class="n">action_string</span> <span class="o">=</span> <span class="n">json</span><span class="o">.</span><span class="n">dumps</span><span class="p">(</span><span class="n">action</span><span class="p">)</span> <span class="o">+</span> <span class="s2">&quot;</span><span class="se">\n</span><span class="s2">&quot;</span>
-    <span class="n">payload_string</span><span class="o">=</span><span class="s2">&quot;&quot;</span>
+    <span class="n">action_string</span> <span class="o">=</span> <span class="n">json</span><span class="o">.</span><span class="n">dumps</span><span class="p">(</span><span class="n">action</span><span class="p">)</span> <span class="o">+</span> <span class="s2">"</span><span class="se">\n</span><span class="s2">"</span>
+    <span class="n">payload_string</span><span class="o">=</span><span class="s2">""</span>
     <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">start_id</span><span class="p">,</span><span class="n">start_id</span><span class="o">+</span><span class="mi">500</span><span class="p">):</span>
         <span class="k">if</span> <span class="n">i</span><span class="o">==</span><span class="n">data</span><span class="o">.</span><span class="n">num_rows</span><span class="p">:</span>
             <span class="k">break</span>
         <span class="n">datum</span> <span class="o">=</span> <span class="n">data</span><span class="p">[</span><span class="n">i</span><span class="p">]</span>
         <span class="n">payload_string</span> <span class="o">+=</span> <span class="n">action_string</span>
-        <span class="n">this_line</span> <span class="o">=</span> <span class="n">json</span><span class="o">.</span><span class="n">dumps</span><span class="p">(</span><span class="n">datum</span><span class="p">)</span> <span class="o">+</span> <span class="s2">&quot;</span><span class="se">\n</span><span class="s2">&quot;</span>
+        <span class="n">this_line</span> <span class="o">=</span> <span class="n">json</span><span class="o">.</span><span class="n">dumps</span><span class="p">(</span><span class="n">datum</span><span class="p">)</span> <span class="o">+</span> <span class="s2">"</span><span class="se">\n</span><span class="s2">"</span>
         <span class="n">payload_string</span> <span class="o">+=</span> <span class="n">this_line</span>
     <span class="k">return</span> <span class="n">payload_string</span>
 
 <span class="k">for</span> <span class="n">j</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">documents</span><span class="o">.</span><span class="n">num_rows</span><span class="p">,</span> <span class="mi">500</span><span class="p">):</span>
     <span class="n">response</span><span class="o">=</span><span class="n">client</span><span class="o">.</span><span class="n">bulk</span><span class="p">(</span><span class="n">body</span><span class="o">=</span><span class="n">payload_constructor</span><span class="p">(</span><span class="n">documents</span><span class="p">,</span><span class="n">j</span><span class="p">,</span><span class="n">action</span><span class="p">),</span><span class="n">index</span><span class="o">=</span><span class="n">index_name</span><span class="p">)</span>
-    <span class="nb">print</span><span class="p">(</span><span class="n">j</span><span class="p">,</span> <span class="s2">&quot; Errors:&quot;</span><span class="p">,</span> <span class="n">response</span><span class="p">[</span><span class="s1">&#39;errors&#39;</span><span class="p">])</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">j</span><span class="p">,</span> <span class="s2">" Errors:"</span><span class="p">,</span> <span class="n">response</span><span class="p">[</span><span class="s1">'errors'</span><span class="p">])</span>
 </pre></div>
 </div>
 <p>Após finalizar a indexação dos documentos na base de dados, poderão então ser realizadas pesquisas
@@ -706,13 +763,13 @@ mostra como fazer uma destas pesquisas após calcular externamente os <em>embedd
 <code class="docutils literal notranslate"><span class="pre">query</span></code> de pesquisa:</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">query_emb</span> <span class="o">=</span> <span class="n">model</span><span class="o">.</span><span class="n">encode</span><span class="p">(</span><span class="n">query</span><span class="p">)</span>
 <span class="n">query_body</span><span class="o">=</span><span class="p">{</span>
-    <span class="s2">&quot;size&quot;</span><span class="p">:</span> <span class="mi">5</span><span class="p">,</span>
-    <span class="s2">&quot;_source&quot;</span><span class="p">:</span> <span class="p">[</span><span class="s2">&quot;title&quot;</span><span class="p">,</span> <span class="s2">&quot;id&quot;</span><span class="p">,</span> <span class="s2">&quot;text&quot;</span><span class="p">,</span> <span class="s2">&quot;url&quot;</span><span class="p">],</span>
-    <span class="s2">&quot;query&quot;</span><span class="p">:</span> <span class="p">{</span>
-        <span class="s2">&quot;knn&quot;</span><span class="p">:</span> <span class="p">{</span>
-            <span class="s2">&quot;embeddings&quot;</span><span class="p">:</span> <span class="p">{</span>
-                <span class="s2">&quot;vector&quot;</span><span class="p">:</span> <span class="n">query_emb</span><span class="o">.</span><span class="n">tolist</span><span class="p">(),</span>
-                <span class="s2">&quot;k&quot;</span><span class="p">:</span> <span class="mi">2</span><span class="p">,</span>
+    <span class="s2">"size"</span><span class="p">:</span> <span class="mi">5</span><span class="p">,</span>
+    <span class="s2">"_source"</span><span class="p">:</span> <span class="p">[</span><span class="s2">"title"</span><span class="p">,</span> <span class="s2">"id"</span><span class="p">,</span> <span class="s2">"text"</span><span class="p">,</span> <span class="s2">"url"</span><span class="p">],</span>
+    <span class="s2">"query"</span><span class="p">:</span> <span class="p">{</span>
+        <span class="s2">"knn"</span><span class="p">:</span> <span class="p">{</span>
+            <span class="s2">"embeddings"</span><span class="p">:</span> <span class="p">{</span>
+                <span class="s2">"vector"</span><span class="p">:</span> <span class="n">query_emb</span><span class="o">.</span><span class="n">tolist</span><span class="p">(),</span>
+                <span class="s2">"k"</span><span class="p">:</span> <span class="mi">2</span><span class="p">,</span>
             <span class="p">}</span>
         <span class="p">}</span>
     <span class="p">}</span>
@@ -728,14 +785,14 @@ para possibilitar pesquisas semânticas sem necessitar de calcular <em>embedding
 A <a class="reference external" href="https://docs.opensearch.org/latest/ml-commons-plugin/custom-local-models/">documentação</a> explica como fazer este registo.
 Neste caso, a pesquisa pode ser feita da forma:</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">query_body</span><span class="o">=</span><span class="p">{</span>
-    <span class="s2">&quot;size&quot;</span><span class="p">:</span> <span class="mi">5</span><span class="p">,</span>
-    <span class="s1">&#39;_source&#39;</span><span class="p">:</span> <span class="p">[</span><span class="s1">&#39;title&#39;</span><span class="p">,</span><span class="s1">&#39;id&#39;</span><span class="p">,</span><span class="s1">&#39;text&#39;</span><span class="p">,</span><span class="s1">&#39;url&#39;</span><span class="p">],</span>
-    <span class="s2">&quot;query&quot;</span><span class="p">:</span> <span class="p">{</span>
-        <span class="s2">&quot;neural&quot;</span><span class="p">:</span> <span class="p">{</span>
-            <span class="s2">&quot;embeddings&quot;</span><span class="p">:</span> <span class="p">{</span>
-                <span class="s2">&quot;query_text&quot;</span><span class="p">:</span> <span class="n">query_str</span><span class="p">,</span>
-                <span class="s2">&quot;model_id&quot;</span><span class="p">:</span> <span class="n">model_id</span><span class="p">,</span>
-                <span class="s2">&quot;k&quot;</span><span class="p">:</span> <span class="mi">2</span>
+    <span class="s2">"size"</span><span class="p">:</span> <span class="mi">5</span><span class="p">,</span>
+    <span class="s1">'_source'</span><span class="p">:</span> <span class="p">[</span><span class="s1">'title'</span><span class="p">,</span><span class="s1">'id'</span><span class="p">,</span><span class="s1">'text'</span><span class="p">,</span><span class="s1">'url'</span><span class="p">],</span>
+    <span class="s2">"query"</span><span class="p">:</span> <span class="p">{</span>
+        <span class="s2">"neural"</span><span class="p">:</span> <span class="p">{</span>
+            <span class="s2">"embeddings"</span><span class="p">:</span> <span class="p">{</span>
+                <span class="s2">"query_text"</span><span class="p">:</span> <span class="n">query_str</span><span class="p">,</span>
+                <span class="s2">"model_id"</span><span class="p">:</span> <span class="n">model_id</span><span class="p">,</span>
+                <span class="s2">"k"</span><span class="p">:</span> <span class="mi">2</span>
             <span class="p">}</span>
         <span class="p">}</span>
     <span class="p">}</span>
@@ -759,7 +816,7 @@ na base de dados para responder ao utilizador. Para tal, pode ser criada
 uma <em>prompt</em> para o AMALIA com esta questão e a <code class="docutils literal notranslate"><span class="pre">mensagem</span></code> original,
 junto com um conjunto de regras e exemplos de situações em que deverá ou
 não ser feita pesquisa. Um exemplo genérico é:</p>
-<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>Com base na seguinte frase: &quot;{mensagem}&quot;
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>Com base na seguinte frase: "{mensagem}"
 Devemos fazer uma pesquisa na base de dados? Só podes responder com sim ou não.
 Situações em que deves fazer pesquisa:
 - Tens informação limitada ou incerta sobre o assunto
@@ -773,10 +830,10 @@ Situações em que não deves fazer pesquisa:
 - Conversas informais que não requerem informação factual
 &lt;...&gt;
 EXEMPLOS:
-Pergunta: &quot;Quem é &lt;pessoa específica&gt;?&quot; → Sim
-Pergunta: &quot;O que é &lt;assunto específico&gt;?&quot; → Sim
-Pergunta: &quot;Como estás?&quot; → Não
-Pergunta: &quot;Olá bom dia!&quot; → Não
+Pergunta: "Quem é &lt;pessoa específica&gt;?" → Sim
+Pergunta: "O que é &lt;assunto específico&gt;?" → Sim
+Pergunta: "Como estás?" → Não
+Pergunta: "Olá bom dia!" → Não
 &lt;...&gt;
 A tua resposta [Sim/Não]:
 </pre></div>
@@ -786,15 +843,15 @@ ao AMALIA para extrair os termos essenciais da <code class="docutils literal not
 aplicar formatações necessárias para melhorar os resultados da pesquisa.
 Genericamente, esta <em>prompt</em> poderá ter a forma:</p>
 <div class="highlight-text notranslate"><div class="highlight"><pre><span></span>Com base na pergunta do utilizador, gera uma query de pesquisa para a base de dados.
-Pergunta: &quot;{mensagem}&quot;
+Pergunta: "{mensagem}"
 Regras para criar a query:
 - Mantém apenas os termos essenciais
 - Escreve em minúsculas exceto nomes próprios
 - Não uses aspas ou caracteres especiais
 &lt;...&gt;
 EXEMPLOS:
-Pergunta: &quot;Quem é &lt;pessoa específica&gt;?&quot; → Query: &quot;&lt;pessoa específica&gt;&quot;
-Pergunta: &quot;O que é &lt;assunto específico&gt;?&quot; → Query: &quot;&lt;assunto específico&gt;&quot;
+Pergunta: "Quem é &lt;pessoa específica&gt;?" → Query: "&lt;pessoa específica&gt;"
+Pergunta: "O que é &lt;assunto específico&gt;?" → Query: "&lt;assunto específico&gt;"
 &lt;...&gt;
 Responde apenas completando a próxima frase.
 Query de pesquisa:
@@ -846,8 +903,8 @@ modelo e o seu <em>tokenizer</em>, e por definir o pré-processamento de imagem:
 <span class="kn">from</span><span class="w"> </span><span class="nn">torchvision</span><span class="w"> </span><span class="kn">import</span> <span class="n">transforms</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">transformers</span><span class="w"> </span><span class="kn">import</span> <span class="n">AutoTokenizer</span><span class="p">,</span> <span class="n">LlavaNextForConditionalGeneration</span>
 
-<span class="n">device</span> <span class="o">=</span> <span class="s2">&quot;cuda&quot;</span> <span class="k">if</span> <span class="n">torch</span><span class="o">.</span><span class="n">cuda</span><span class="o">.</span><span class="n">is_available</span><span class="p">()</span> <span class="k">else</span> <span class="s2">&quot;cpu&quot;</span>
-<span class="n">amalia_id</span> <span class="o">=</span> <span class="s2">&quot;amalia-llm/AMALIA-VL-DPO&quot;</span>
+<span class="n">device</span> <span class="o">=</span> <span class="s2">"cuda"</span> <span class="k">if</span> <span class="n">torch</span><span class="o">.</span><span class="n">cuda</span><span class="o">.</span><span class="n">is_available</span><span class="p">()</span> <span class="k">else</span> <span class="s2">"cpu"</span>
+<span class="n">amalia_id</span> <span class="o">=</span> <span class="s2">"amalia-llm/AMALIA-VL-DPO"</span>
 
 <span class="n">model</span> <span class="o">=</span> <span class="n">LlavaNextForConditionalGeneration</span><span class="o">.</span><span class="n">from_pretrained</span><span class="p">(</span><span class="n">amalia_id</span><span class="p">)</span><span class="o">.</span><span class="n">to</span><span class="p">(</span><span class="n">device</span><span class="p">)</span><span class="o">.</span><span class="n">eval</span><span class="p">()</span>
 <span class="n">tokenizer</span> <span class="o">=</span> <span class="n">AutoTokenizer</span><span class="o">.</span><span class="n">from_pretrained</span><span class="p">(</span><span class="n">amalia_id</span><span class="p">)</span>
@@ -861,13 +918,13 @@ modelo e o seu <em>tokenizer</em>, e por definir o pré-processamento de imagem:
 <p>A base de dados é preparada reduzindo cada vídeo a um conjunto de <em>frames</em>
 representativos por amostragem uniforme, por exemplo um <em>frame</em> a cada dois
 segundos com o <code class="docutils literal notranslate"><span class="pre">ffmpeg</span></code>:</p>
-<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>ffmpeg<span class="w"> </span>-i<span class="w"> </span>video.mp4<span class="w"> </span>-vf<span class="w"> </span><span class="s2">&quot;fps=1/2&quot;</span><span class="w"> </span>keyframes/&lt;video_id&gt;/%05d.jpg
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>ffmpeg<span class="w"> </span>-i<span class="w"> </span>video.mp4<span class="w"> </span>-vf<span class="w"> </span><span class="s2">"fps=1/2"</span><span class="w"> </span>keyframes/&lt;video_id&gt;/%05d.jpg
 </pre></div>
 </div>
 <p>Organizando os <em>frames</em> por vídeo, cada um fica ligado à sua origem, o que
 mais tarde permite recuperar o vídeo correspondente a cada <em>frame</em>:</p>
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">FRAME_DIR</span><span class="p">,</span> <span class="n">VIDEO_DIR</span> <span class="o">=</span> <span class="n">Path</span><span class="p">(</span><span class="s2">&quot;keyframes&quot;</span><span class="p">),</span> <span class="n">Path</span><span class="p">(</span><span class="s2">&quot;videos&quot;</span><span class="p">)</span>  <span class="c1"># vídeos: videos/&lt;video_id&gt;.mp4</span>
-<span class="n">frames</span> <span class="o">=</span> <span class="nb">sorted</span><span class="p">(</span><span class="n">FRAME_DIR</span><span class="o">.</span><span class="n">rglob</span><span class="p">(</span><span class="s2">&quot;*.jpg&quot;</span><span class="p">))</span>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">FRAME_DIR</span><span class="p">,</span> <span class="n">VIDEO_DIR</span> <span class="o">=</span> <span class="n">Path</span><span class="p">(</span><span class="s2">"keyframes"</span><span class="p">),</span> <span class="n">Path</span><span class="p">(</span><span class="s2">"videos"</span><span class="p">)</span>  <span class="c1"># vídeos: videos/&lt;video_id&gt;.mp4</span>
+<span class="n">frames</span> <span class="o">=</span> <span class="nb">sorted</span><span class="p">(</span><span class="n">FRAME_DIR</span><span class="o">.</span><span class="n">rglob</span><span class="p">(</span><span class="s2">"*.jpg"</span><span class="p">))</span>
 </pre></div>
 </div>
 <p>Cada <em>keyframe</em> é depois convertido num único vetor: passa pelo <em>vision tower</em>
@@ -876,7 +933,7 @@ e pelo <em>connector</em> do AMALIA-VL, e calcula-se o vetor médio dos
 índice pesquisável:</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="nd">@torch</span><span class="o">.</span><span class="n">no_grad</span><span class="p">()</span>
 <span class="k">def</span><span class="w"> </span><span class="nf">embed_images</span><span class="p">(</span><span class="n">paths</span><span class="p">):</span>
-    <span class="n">pixel_values</span> <span class="o">=</span> <span class="n">torch</span><span class="o">.</span><span class="n">stack</span><span class="p">([</span><span class="n">preprocess</span><span class="p">(</span><span class="n">Image</span><span class="o">.</span><span class="n">open</span><span class="p">(</span><span class="n">p</span><span class="p">)</span><span class="o">.</span><span class="n">convert</span><span class="p">(</span><span class="s2">&quot;RGB&quot;</span><span class="p">))</span> <span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="n">paths</span><span class="p">])</span>
+    <span class="n">pixel_values</span> <span class="o">=</span> <span class="n">torch</span><span class="o">.</span><span class="n">stack</span><span class="p">([</span><span class="n">preprocess</span><span class="p">(</span><span class="n">Image</span><span class="o">.</span><span class="n">open</span><span class="p">(</span><span class="n">p</span><span class="p">)</span><span class="o">.</span><span class="n">convert</span><span class="p">(</span><span class="s2">"RGB"</span><span class="p">))</span> <span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="n">paths</span><span class="p">])</span>
     <span class="n">pixel_values</span> <span class="o">=</span> <span class="n">pixel_values</span><span class="o">.</span><span class="n">to</span><span class="p">(</span><span class="n">device</span><span class="p">,</span> <span class="n">model</span><span class="o">.</span><span class="n">dtype</span><span class="p">)</span>
     <span class="n">visual_tokens</span> <span class="o">=</span> <span class="n">model</span><span class="o">.</span><span class="n">vision_tower</span><span class="p">(</span><span class="n">pixel_values</span><span class="o">=</span><span class="n">pixel_values</span><span class="p">)</span><span class="o">.</span><span class="n">last_hidden_state</span>
     <span class="n">feats</span> <span class="o">=</span> <span class="n">model</span><span class="o">.</span><span class="n">multi_modal_projector</span><span class="p">(</span><span class="n">visual_tokens</span><span class="p">)</span><span class="o">.</span><span class="n">mean</span><span class="p">(</span><span class="n">dim</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
@@ -890,7 +947,7 @@ e pelo <em>connector</em> do AMALIA-VL, e calcula-se o vetor médio dos
 índice são então ordenados pela sua similaridade com este vetor:</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="nd">@torch</span><span class="o">.</span><span class="n">no_grad</span><span class="p">()</span>
 <span class="k">def</span><span class="w"> </span><span class="nf">search</span><span class="p">(</span><span class="n">query</span><span class="p">,</span> <span class="n">k</span><span class="o">=</span><span class="mi">100</span><span class="p">):</span>
-    <span class="n">ids</span> <span class="o">=</span> <span class="n">tokenizer</span><span class="p">([</span><span class="n">query</span><span class="p">],</span> <span class="n">return_tensors</span><span class="o">=</span><span class="s2">&quot;pt&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">input_ids</span><span class="o">.</span><span class="n">to</span><span class="p">(</span><span class="n">device</span><span class="p">)</span>
+    <span class="n">ids</span> <span class="o">=</span> <span class="n">tokenizer</span><span class="p">([</span><span class="n">query</span><span class="p">],</span> <span class="n">return_tensors</span><span class="o">=</span><span class="s2">"pt"</span><span class="p">)</span><span class="o">.</span><span class="n">input_ids</span><span class="o">.</span><span class="n">to</span><span class="p">(</span><span class="n">device</span><span class="p">)</span>
     <span class="n">q</span> <span class="o">=</span> <span class="n">model</span><span class="o">.</span><span class="n">get_input_embeddings</span><span class="p">()(</span><span class="n">ids</span><span class="p">)</span><span class="o">.</span><span class="n">mean</span><span class="p">(</span><span class="n">dim</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
     <span class="n">q</span> <span class="o">=</span> <span class="n">torch</span><span class="o">.</span><span class="n">nn</span><span class="o">.</span><span class="n">functional</span><span class="o">.</span><span class="n">normalize</span><span class="p">(</span><span class="n">q</span><span class="p">,</span> <span class="n">dim</span><span class="o">=-</span><span class="mi">1</span><span class="p">)</span>
     <span class="n">scores</span> <span class="o">=</span> <span class="p">(</span><span class="n">index</span> <span class="o">@</span> <span class="n">q</span><span class="o">.</span><span class="n">T</span><span class="p">)</span><span class="o">.</span><span class="n">squeeze</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
@@ -910,12 +967,12 @@ melhor <em>frame</em>. O resultado é o próprio ficheiro de vídeo, acompanhado
             <span class="n">best</span><span class="p">[</span><span class="n">video_id</span><span class="p">]</span> <span class="o">=</span> <span class="p">(</span><span class="n">score</span><span class="p">,</span> <span class="n">frame_path</span><span class="p">)</span>
     <span class="n">ranked</span> <span class="o">=</span> <span class="nb">sorted</span><span class="p">(</span><span class="n">best</span><span class="o">.</span><span class="n">items</span><span class="p">(),</span> <span class="n">key</span><span class="o">=</span><span class="k">lambda</span> <span class="n">kv</span><span class="p">:</span> <span class="n">kv</span><span class="p">[</span><span class="mi">1</span><span class="p">][</span><span class="mi">0</span><span class="p">],</span> <span class="n">reverse</span><span class="o">=</span><span class="kc">True</span><span class="p">)[:</span><span class="n">k</span><span class="p">]</span>
     <span class="k">return</span> <span class="p">[</span>
-        <span class="p">{</span><span class="s2">&quot;video&quot;</span><span class="p">:</span> <span class="nb">next</span><span class="p">(</span><span class="n">VIDEO_DIR</span><span class="o">.</span><span class="n">glob</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">video_id</span><span class="si">}</span><span class="s2">.*&quot;</span><span class="p">)),</span> <span class="s2">&quot;score&quot;</span><span class="p">:</span> <span class="n">score</span><span class="p">,</span> <span class="s2">&quot;thumbnail&quot;</span><span class="p">:</span> <span class="n">frame</span><span class="p">}</span>
+        <span class="p">{</span><span class="s2">"video"</span><span class="p">:</span> <span class="nb">next</span><span class="p">(</span><span class="n">VIDEO_DIR</span><span class="o">.</span><span class="n">glob</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">video_id</span><span class="si">}</span><span class="s2">.*"</span><span class="p">)),</span> <span class="s2">"score"</span><span class="p">:</span> <span class="n">score</span><span class="p">,</span> <span class="s2">"thumbnail"</span><span class="p">:</span> <span class="n">frame</span><span class="p">}</span>
         <span class="k">for</span> <span class="n">video_id</span><span class="p">,</span> <span class="p">(</span><span class="n">score</span><span class="p">,</span> <span class="n">frame</span><span class="p">)</span> <span class="ow">in</span> <span class="n">ranked</span>
     <span class="p">]</span>
 
-<span class="k">for</span> <span class="n">hit</span> <span class="ow">in</span> <span class="n">search_videos</span><span class="p">(</span><span class="s2">&quot;uma pessoa a andar a cavalo numa praia&quot;</span><span class="p">):</span>
-    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">hit</span><span class="p">[</span><span class="s1">&#39;score&#39;</span><span class="p">]</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">  </span><span class="si">{</span><span class="n">hit</span><span class="p">[</span><span class="s1">&#39;video&#39;</span><span class="p">]</span><span class="si">}</span><span class="s2">  (frame: </span><span class="si">{</span><span class="n">hit</span><span class="p">[</span><span class="s1">&#39;thumbnail&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">name</span><span class="si">}</span><span class="s2">)&quot;</span><span class="p">)</span>
+<span class="k">for</span> <span class="n">hit</span> <span class="ow">in</span> <span class="n">search_videos</span><span class="p">(</span><span class="s2">"uma pessoa a andar a cavalo numa praia"</span><span class="p">):</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">hit</span><span class="p">[</span><span class="s1">'score'</span><span class="p">]</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">  </span><span class="si">{</span><span class="n">hit</span><span class="p">[</span><span class="s1">'video'</span><span class="p">]</span><span class="si">}</span><span class="s2">  (frame: </span><span class="si">{</span><span class="n">hit</span><span class="p">[</span><span class="s1">'thumbnail'</span><span class="p">]</span><span class="o">.</span><span class="n">name</span><span class="si">}</span><span class="s2">)"</span><span class="p">)</span>
 </pre></div>
 </div>
 <p>O índice é calculado uma vez e reutilizado em todas as consultas; para coleções
@@ -945,11 +1002,11 @@ substituída por um índice de vizinhos mais próximos aproximados.</p>
       </div>
     </a>
     <a class="right-next"
-       href="model_card.html"
+       href="tools.html"
        title="next page">
       <div class="prev-next-info">
         <p class="prev-next-subtitle">next</p>
-        <p class="prev-next-title">Ficha do Modelo</p>
+        <p class="prev-next-title">Utilização de Ferramentas</p>
       </div>
       <i class="fa-solid fa-angle-right"></i>
     </a>
@@ -970,7 +1027,7 @@ substituída por um índice de vizinhos mais próximos aproximados.</p>
     <i class="fa-solid fa-list"></i> Contents
   </div>
   <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
-    <ul class="visible nav section-nav flex-column">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#indexacao-e-pesquisa-de-documentos">Indexação e Pesquisa de Documentos</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#implementacao-do-fluxo-de-rag">Implementação do Fluxo de RAG</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#seguranca">Segurança</a></li>
@@ -1015,8 +1072,8 @@ substituída por um índice de vizinhos mais próximos aproximados.</p>
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="_static/scripts/bootstrap.js?digest=8878045cc6db502f8baf"></script>
-<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=8878045cc6db502f8baf"></script>
+  <script defer src="_static/scripts/bootstrap.js?digest=90905a2f556bf617f1a9"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=90905a2f556bf617f1a9"></script>
 
   <footer class="bd-footer">
   </footer>

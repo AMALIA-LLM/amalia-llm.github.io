@@ -1,0 +1,1008 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="./" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Utilização de Ferramentas &#8212; Documentação AMALIA</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="_static/styles/theme.css?digest=90905a2f556bf617f1a9" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=90905a2f556bf617f1a9" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=8f2a1f02" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=4418a689" />
+    <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="_static/scripts/fontawesome.js?digest=90905a2f556bf617f1a9"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=90905a2f556bf617f1a9" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=90905a2f556bf617f1a9" />
+
+    <script src="_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="_static/copybutton.js?v=f281be69"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'tools';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/js/brands.min.js"></script>
+    <link rel="icon" href="_static/favicon.png"/>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="Ficha do Modelo" href="model_card.html" />
+    <link rel="prev" title="Construir Aplicações RAG" href="rag.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="_static/searchtools.js"></script>
+    <script src="_static/language_data.js"></script>
+    <script src="searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search..."
+         aria-label="Search..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="index.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="_static/logo-color-black.png" class="logo__image only-light" alt="Documentação AMALIA - Home"/>
+    <img src="_static/logo-color-white.png" class="logo__image only-dark pst-js-only" alt="Documentação AMALIA - Home"/>
+  
+  
+</a></div>
+        <div class="sidebar-primary-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/AMALIA-LLM" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://huggingface.co/amalia-llm" title="HuggingFace" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-hugging-face fa-lg" aria-hidden="true"></i><span class="visually-hidden">HuggingFace</span></a>
+        </li>
+</ul></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links" id="bd-docs-nav" aria-label="Main Navigation">
+    <div class="bd-toc-item navbar-nav">
+        <ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="intro.html">Introdução</a></li>
+<li class="toctree-l1"><a class="reference internal" href="rag.html">Construir Aplicações RAG</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">Utilização de Ferramentas</a></li>
+<li class="toctree-l1"><a class="reference internal" href="model_card.html">Ficha do Modelo</a></li>
+<li class="toctree-l1"><a class="reference internal" href="multimodal_model_card.html">Ficha do Modelo Multimodal</a></li>
+</ul>
+
+    </div>
+</nav>
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+    const jsonUrl = "_static/global_sections.json";
+    const currentDocname = "tools";
+
+    fetch(jsonUrl)
+        .then(response => response.json())
+        .then(globalSections => {
+            const sidebarItems = document.querySelectorAll(".bd-links li.toctree-l1");
+            let activeLi = null;
+
+            sidebarItems.forEach((li, index) => {
+                const link = li.querySelector("a.reference.internal");
+                if (!link) return;
+
+                let href = link.getAttribute("href");
+                let cleanKey;
+
+                if (href.startsWith("#") || href === "") {
+                    cleanKey = currentDocname;
+                } else {
+                    cleanKey = href.split('#')[0].replace(/\.html$/, "").replace(/^(\.\.\/)+/, "");
+                }
+
+                if (cleanKey === "." || cleanKey === "") cleanKey = "index";
+
+                const sections = globalSections[cleanKey];
+
+                if (sections && sections.length > 0) {
+                    let subUl = li.querySelector("ul");
+                    let hasExistingToggle = li.classList.contains("has-children");
+
+                    if (!subUl) {
+                        subUl = document.createElement("ul");
+                        subUl.classList.add("nav", "bd-sidenav", "custom-injected-ul");
+                        li.appendChild(subUl);
+                    }
+
+                    if (li.classList.contains("current") || li.classList.contains("active")) {
+                        activeLi = li;
+                    }
+
+                    if (!hasExistingToggle) {
+                        li.classList.add("has-children");
+                        const toggleId = `custom-toggle-${index}`;
+
+                        const checkbox = document.createElement("input");
+                        checkbox.type = "checkbox";
+                        checkbox.id = toggleId;
+                        checkbox.classList.add("custom-toctree-checkbox");
+
+                        if (li.classList.contains("current") || li.classList.contains("active")) {
+                            checkbox.checked = true;
+                        }
+
+                        const label = document.createElement("label");
+                        label.setAttribute("for", toggleId);
+                        label.classList.add("custom-toggle-label");
+                        label.innerHTML = '<i class="fa-solid fa-chevron-down"></i>';
+
+                        link.after(label);
+                        link.after(checkbox);
+                    }
+
+                    sections.forEach(sec => {
+                        const targetHref = href.startsWith("#") ? `#${sec.id}` : `${href.split('#')[0]}#${sec.id}`;
+                        if (subUl.querySelector(`a[href*="#${sec.id}"]`)) return;
+
+                        const subLi = document.createElement("li");
+                        subLi.classList.add(`toctree-l${sec.level + 1}`);
+
+                        const subLink = document.createElement("a");
+                        subLink.classList.add("reference", "internal");
+                        subLink.href = targetHref;
+                        subLink.innerText = sec.title;
+                        subLink.setAttribute("data-level", sec.level);
+
+                        subLi.appendChild(subLink);
+                        subUl.appendChild(subLi);
+                    });
+                }
+            });
+
+            if (activeLi) {
+                const subLinks = activeLi.querySelectorAll("ul.custom-injected-ul a");
+                const targets = [];
+
+                subLinks.forEach(a => {
+                    const hash = a.getAttribute("href").split("#")[1];
+                    if (hash) {
+                        const el = document.getElementById(hash);
+                        if (el) targets.push({ link: a, element: el });
+                    }
+                });
+
+                function updateScrollspy() {
+                    let currentTarget = null;
+                    const scrollPos = window.scrollY || document.documentElement.scrollTop;
+
+                    for (const target of targets) {
+                        if (target.element.offsetTop - 120 <= scrollPos) {
+                            currentTarget = target;
+                        } else {
+                            break;
+                        }
+                    }
+
+                    // Clear previous highlights
+                    subLinks.forEach(a => {
+                        a.classList.remove("custom-active-heading");
+                        a.classList.remove("custom-active-parent-heading");
+                    });
+
+                    if (currentTarget) {
+                        currentTarget.link.classList.add("custom-active-heading");
+
+                        // Walk backwards to find and highlight the parent header
+                        let currentLevel = parseInt(currentTarget.link.getAttribute("data-level"));
+                        const subLinksArr = Array.from(subLinks);
+                        const activeIndex = subLinksArr.indexOf(currentTarget.link);
+
+                        for (let i = activeIndex - 1; i >= 0; i--) {
+                            let iterLevel = parseInt(subLinksArr[i].getAttribute("data-level"));
+                            // If we find an element with a higher hierarchy (lower number)
+                            if (iterLevel < currentLevel) {
+                                subLinksArr[i].classList.add("custom-active-parent-heading");
+                                currentLevel = iterLevel;
+                            }
+                            if (currentLevel === 1) break;
+                        }
+                    }
+                }
+
+                window.addEventListener("scroll", updateScrollspy);
+                setTimeout(updateScrollspy, 200);
+            }
+        })
+        .catch(err => console.error("Error fetching global sections: ", err));
+});
+</script>
+
+<style>
+    .bd-links input.custom-toctree-checkbox {
+        display: none !important;
+    }
+
+    .bd-links li.has-children {
+        position: relative;
+    }
+
+    .bd-links li.has-children > a {
+        padding-right: 2rem !important;
+    }
+
+    .bd-links .custom-toggle-label {
+        position: absolute;
+        right: 0;
+        top: 0;
+        height: 2.2rem;
+        display: flex;
+        align-items: center;
+        padding: 0 0.5rem;
+        cursor: pointer;
+        color: var(--pst-color-text-muted, #555);
+        z-index: 10;
+    }
+
+    .bd-links .custom-toggle-label i,
+    .bd-links .custom-toggle-label svg {
+        transition: transform 0.2s ease-out;
+    }
+    .bd-links input.custom-toctree-checkbox:checked + label.custom-toggle-label i,
+    .bd-links input.custom-toctree-checkbox:checked + label.custom-toggle-label svg {
+        transform: rotate(180deg);
+    }
+
+    .bd-links input.custom-toctree-checkbox ~ ul {
+        display: none;
+    }
+    .bd-links input.custom-toctree-checkbox:checked ~ ul {
+        display: block;
+    }
+
+    .bd-links ul.custom-injected-ul li a {
+        color: var(--pst-color-text-base, #333) !important;
+        text-decoration: none !important;
+        display: block;
+        transition: color 0.15s ease-in-out, opacity 0.15s ease-in-out;
+        padding: 0.25rem 0 !important;
+        position: relative;
+    }
+    .bd-links ul.custom-injected-ul li a:hover {
+        color: var(--pst-color-primary, #2f54eb) !important;
+        opacity: 1 !important;
+    }
+
+    /* Indentation base logic */
+    .bd-links ul.custom-injected-ul li a[data-level="1"] {
+        padding-left: 1.2rem !important;
+        font-size: 0.9em !important;
+    }
+    .bd-links ul.custom-injected-ul li a[data-level="2"] {
+        padding-left: 2.0rem !important;
+        font-size: 0.85em !important;
+        opacity: 0.8;
+    }
+    .bd-links ul.custom-injected-ul li a[data-level="3"] {
+        padding-left: 2.8rem !important;
+        font-size: 0.82em !important;
+        opacity: 0.65;
+    }
+
+    /* Fixed Box-Shadow for the Main Sphinx Header */
+    .bd-links li.current > a.reference.internal,
+    .bd-links li.active > a.reference.internal {
+        box-shadow: inset 3px 0 0 0 var(--pst-color-primary, #2f54eb) !important;
+    }
+
+    /* Active Highlight States */
+    .bd-links ul.custom-injected-ul li a.custom-active-heading,
+    .bd-links ul.custom-injected-ul li a.custom-active-parent-heading {
+        color: var(--pst-color-primary, #2f54eb) !important;
+        font-weight: 600 !important;
+        opacity: 1 !important;
+    }
+
+    /* --- UPDATED: Indented Blue Marker via Pseudo-element --- */
+    /* Now applies to BOTH the exact active section and its parent */
+    .bd-links ul.custom-injected-ul li a.custom-active-heading::before,
+    .bd-links ul.custom-injected-ul li a.custom-active-parent-heading::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        width: 3px;
+        background-color: var(--pst-color-primary, #2f54eb);
+    }
+
+    /* Match the line offset to align properly with the text indentation */
+    .bd-links ul.custom-injected-ul li a[data-level="1"].custom-active-heading::before,
+    .bd-links ul.custom-injected-ul li a[data-level="1"].custom-active-parent-heading::before {
+        left: 0;
+    }
+
+    .bd-links ul.custom-injected-ul li a[data-level="2"].custom-active-heading::before,
+    .bd-links ul.custom-injected-ul li a[data-level="2"].custom-active-parent-heading::before {
+        left: 0.8rem;
+    }
+
+    .bd-links ul.custom-injected-ul li a[data-level="3"].custom-active-heading::before,
+    .bd-links ul.custom-injected-ul li a[data-level="3"].custom-active-parent-heading::before {
+        left: 1.6rem;
+    }
+
+    /* Dark mode */
+    html[data-theme="dark"] .bd-links ul.custom-injected-ul li a {
+        color: var(--pst-color-text-base, #d1d5db) !important;
+    }
+    html[data-theme="dark"] .bd-links ul.custom-injected-ul li a:hover,
+    html[data-theme="dark"] .bd-links ul.custom-injected-ul li a.custom-active-heading,
+    html[data-theme="dark"] .bd-links ul.custom-injected-ul li a.custom-active-parent-heading {
+        color: var(--pst-color-primary, #597ef7) !important;
+    }
+</style></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+  </ul>
+</div>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Utilização de Ferramentas</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#definir-as-ferramentas">Definir as Ferramentas</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#o-ciclo-de-chamadas">O Ciclo de Chamadas</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ligar-o-rag-como-ferramenta">Ligar o RAG como Ferramenta</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ligar-a-uma-base-de-dados">Ligar a uma Base de Dados</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#mcp-ferramentas-noutros-programas">MCP: Ferramentas Noutros Programas</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section id="utilizacao-de-ferramentas">
+<h1>Utilização de Ferramentas<a class="headerlink" href="#utilizacao-de-ferramentas" title="Link to this heading">#</a></h1>
+<p>Os modelos AMALIA podem usar <em>ferramentas</em> (<em>tool calling</em>): funções externas que o modelo pede para
+serem executadas, como uma pesquisa na web, uma pesquisa em documentos (RAG), uma consulta a uma base
+de dados ou um serviço oferecido por um servidor MCP. Esta secção explica o mecanismo passo a passo e mostra como o mesmo ciclo serve quatro tipos de ferramentas.</p>
+<p>O modelo nunca executa nada. Escreve o pedido como texto, o código executa a ferramenta, e o resultado
+volta ao modelo como a mensagem seguinte. O fluxo está representado no diagrama abaixo.
+Primeiramente, o pedido do utilizador é enviado ao AMALIA juntamente com as definições das
+ferramentas disponíveis (1). Se precisar de uma ferramenta, o modelo escreve um pedido de chamada
+em texto (2), que a aplicação executa (3). O resultado (4) é devolvido ao modelo como uma nova mensagem (5),
+repetindo-se o ciclo até que o AMALIA tenha informação suficiente para gerar a resposta final (6).</p>
+<a class="reference internal image-reference" href="_images/TOOLS.png"><img alt="Fluxo de utilização de ferramentas" src="_images/TOOLS.png" style="width: 800px;" />
+</a>
+<section id="definir-as-ferramentas">
+<h2>Definir as Ferramentas<a class="headerlink" href="#definir-as-ferramentas" title="Link to this heading">#</a></h2>
+<p>As ferramentas são definidas no <em>chat template</em> do AMALIA: ao passar uma lista de ferramentas a <code class="docutils literal notranslate"><span class="pre">apply_chat_template</span></code>,
+o <em>template</em> escreve as suas definições na <em>prompt</em> e ensina o modelo a pedir uma chamada. Como ocupam contexto em
+cada turno, o conjunto de ferramentas disponíveis deve ser mantido pequeno.</p>
+<p>Cada ferramenta tem duas metades. A <strong>definição</strong>, que é o que o modelo lê, em JSON Schema, e a <strong>implementação</strong>,
+uma função Python executada pela aplicação, que devolve sempre <strong>uma *string*</strong>. Na definição, a <code class="docutils literal notranslate"><span class="pre">description</span></code> informa o
+AMALIA sobre a ferramenta e <em>quando</em> a usar, e os <code class="docutils literal notranslate"><span class="pre">parameters</span></code> descrevem os argumentos, cada um com um tipo e uma descrição.
+A lista <code class="docutils literal notranslate"><span class="pre">TOOLS</span></code> com as definições, e um dicionário <code class="docutils literal notranslate"><span class="pre">REGISTRY</span></code> que associa o nome de cada ferramenta à sua função, ficam da seguinte forma:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">ddgs</span><span class="w"> </span><span class="kn">import</span> <span class="n">DDGS</span>
+
+<span class="n">TOOLS</span> <span class="o">=</span> <span class="p">[</span>
+    <span class="p">{</span>
+        <span class="s2">"type"</span><span class="p">:</span> <span class="s2">"function"</span><span class="p">,</span>
+        <span class="s2">"function"</span><span class="p">:</span> <span class="p">{</span>
+            <span class="s2">"name"</span><span class="p">:</span> <span class="s2">"web_search"</span><span class="p">,</span>
+            <span class="s2">"description"</span><span class="p">:</span> <span class="s2">"Search the web for recent or factual information you do not know (news, prices, current events, who holds a role today). Answer from the results and cite the URL."</span><span class="p">,</span>
+            <span class="s2">"parameters"</span><span class="p">:</span> <span class="p">{</span>
+                <span class="s2">"type"</span><span class="p">:</span> <span class="s2">"object"</span><span class="p">,</span>
+                <span class="s2">"properties"</span><span class="p">:</span> <span class="p">{</span>
+                    <span class="s2">"query"</span><span class="p">:</span> <span class="p">{</span><span class="s2">"type"</span><span class="p">:</span> <span class="s2">"string"</span><span class="p">,</span> <span class="s2">"description"</span><span class="p">:</span> <span class="s2">"A few keywords, not the whole question."</span><span class="p">},</span>
+                    <span class="s2">"max_results"</span><span class="p">:</span> <span class="p">{</span><span class="s2">"type"</span><span class="p">:</span> <span class="s2">"integer"</span><span class="p">,</span> <span class="s2">"description"</span><span class="p">:</span> <span class="s2">"How many results to return (1-10). Default 5."</span><span class="p">},</span>
+                <span class="p">},</span>
+                <span class="s2">"required"</span><span class="p">:</span> <span class="p">[</span><span class="s2">"query"</span><span class="p">],</span>
+            <span class="p">},</span>
+        <span class="p">},</span>
+    <span class="p">},</span>
+<span class="p">]</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">web_search</span><span class="p">(</span><span class="n">query</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">max_results</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">5</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span><span class="p">:</span>
+    <span class="n">results</span> <span class="o">=</span> <span class="n">DDGS</span><span class="p">()</span><span class="o">.</span><span class="n">text</span><span class="p">(</span><span class="n">query</span><span class="p">,</span> <span class="n">region</span><span class="o">=</span><span class="s2">"pt-pt"</span><span class="p">,</span> <span class="n">max_results</span><span class="o">=</span><span class="nb">int</span><span class="p">(</span><span class="n">max_results</span><span class="p">))</span>  <span class="c1"># meta-pesquisa, sem chave de API</span>
+    <span class="k">return</span> <span class="s2">"</span><span class="se">\n</span><span class="s2">"</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">r</span><span class="p">[</span><span class="s1">'title'</span><span class="p">]</span><span class="si">}</span><span class="se">\n</span><span class="si">{</span><span class="n">r</span><span class="p">[</span><span class="s1">'body'</span><span class="p">]</span><span class="si">}</span><span class="se">\n</span><span class="s2">URL: </span><span class="si">{</span><span class="n">r</span><span class="p">[</span><span class="s1">'href'</span><span class="p">]</span><span class="si">}</span><span class="s2">"</span> <span class="k">for</span> <span class="n">r</span> <span class="ow">in</span> <span class="n">results</span><span class="p">)</span>
+
+<span class="n">REGISTRY</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"web_search"</span><span class="p">:</span> <span class="n">web_search</span><span class="p">}</span>
+</pre></div>
+</div>
+<p>Quando precisa de uma ferramenta, o AMALIA escreve a chamada num formato XML aprendido durante o treino:</p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>&lt;tool_call&gt;
+&lt;function=web_search&gt;
+&lt;parameter=query&gt;
+presidente câmara municipal lisboa
+&lt;/parameter&gt;
+&lt;/function&gt;
+&lt;/tool_call&gt;
+</pre></div>
+</div>
+<p>Duas funções auxiliares tratam deste texto. <code class="docutils literal notranslate"><span class="pre">parse_tool_calls</span></code> extrai as chamadas do texto gerado, e <code class="docutils literal notranslate"><span class="pre">run_tool</span></code> executa
+uma chamada e devolve sempre texto, mesmo em caso de erro, para que o modelo possa ler o erro e tentar de novo:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">re</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">parse_tool_calls</span><span class="p">(</span><span class="n">text</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Devolve a lista de chamadas [{"name", "arguments"}] e o texto restante."""</span>
+    <span class="n">calls</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="k">for</span> <span class="n">block</span> <span class="ow">in</span> <span class="n">re</span><span class="o">.</span><span class="n">findall</span><span class="p">(</span><span class="sa">r</span><span class="s2">"&lt;tool_call&gt;(.*?)&lt;/tool_call&gt;"</span><span class="p">,</span> <span class="n">text</span><span class="p">,</span> <span class="n">re</span><span class="o">.</span><span class="n">S</span><span class="p">):</span>
+        <span class="n">func</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">search</span><span class="p">(</span><span class="sa">r</span><span class="s2">"&lt;function=\s*([\w.\-]+)\s*&gt;(.*?)&lt;/function&gt;"</span><span class="p">,</span> <span class="n">block</span><span class="p">,</span> <span class="n">re</span><span class="o">.</span><span class="n">S</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">func</span><span class="p">:</span>
+            <span class="n">params</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">findall</span><span class="p">(</span><span class="sa">r</span><span class="s2">"&lt;parameter=\s*(\w+)\s*&gt;\s*(.*?)\s*&lt;/parameter&gt;"</span><span class="p">,</span> <span class="n">func</span><span class="o">.</span><span class="n">group</span><span class="p">(</span><span class="mi">2</span><span class="p">),</span> <span class="n">re</span><span class="o">.</span><span class="n">S</span><span class="p">)</span>
+            <span class="n">calls</span><span class="o">.</span><span class="n">append</span><span class="p">({</span><span class="s2">"name"</span><span class="p">:</span> <span class="n">func</span><span class="o">.</span><span class="n">group</span><span class="p">(</span><span class="mi">1</span><span class="p">),</span> <span class="s2">"arguments"</span><span class="p">:</span> <span class="nb">dict</span><span class="p">(</span><span class="n">params</span><span class="p">)})</span>
+    <span class="k">return</span> <span class="n">calls</span><span class="p">,</span> <span class="n">re</span><span class="o">.</span><span class="n">sub</span><span class="p">(</span><span class="sa">r</span><span class="s2">"&lt;tool_call&gt;.*?&lt;/tool_call&gt;"</span><span class="p">,</span> <span class="s2">""</span><span class="p">,</span> <span class="n">text</span><span class="p">,</span> <span class="n">flags</span><span class="o">=</span><span class="n">re</span><span class="o">.</span><span class="n">S</span><span class="p">)</span><span class="o">.</span><span class="n">strip</span><span class="p">()</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">run_tool</span><span class="p">(</span><span class="n">name</span><span class="p">,</span> <span class="n">arguments</span><span class="p">):</span>
+    <span class="n">fn</span> <span class="o">=</span> <span class="n">REGISTRY</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">name</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">fn</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="k">return</span> <span class="sa">f</span><span class="s2">"error: unknown tool '</span><span class="si">{</span><span class="n">name</span><span class="si">}</span><span class="s2">'. Available tools: </span><span class="si">{</span><span class="s1">', '</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">REGISTRY</span><span class="p">)</span><span class="si">}</span><span class="s2">"</span>
+    <span class="k">try</span><span class="p">:</span>
+        <span class="k">return</span> <span class="nb">str</span><span class="p">(</span><span class="n">fn</span><span class="p">(</span><span class="o">**</span><span class="n">arguments</span><span class="p">))</span>
+    <span class="k">except</span> <span class="ne">Exception</span> <span class="k">as</span> <span class="n">e</span><span class="p">:</span>  <span class="c1"># argumentos em falta, rede em baixo, etc.</span>
+        <span class="k">return</span> <span class="sa">f</span><span class="s2">"error: </span><span class="si">{</span><span class="n">name</span><span class="si">}</span><span class="s2"> failed: </span><span class="si">{</span><span class="nb">type</span><span class="p">(</span><span class="n">e</span><span class="p">)</span><span class="o">.</span><span class="vm">__name__</span><span class="si">}</span><span class="s2">: </span><span class="si">{</span><span class="n">e</span><span class="si">}</span><span class="s2">"</span>
+</pre></div>
+</div>
+</section>
+<section id="o-ciclo-de-chamadas">
+<h2>O Ciclo de Chamadas<a class="headerlink" href="#o-ciclo-de-chamadas" title="Link to this heading">#</a></h2>
+<p>Com estas peças, o ciclo é simples. Em cada ronda, a <em>prompt</em> é construída com as ferramentas (<code class="docutils literal notranslate"><span class="pre">tools=TOOLS</span></code>) e o modelo
+gera texto, que é analisado à procura de chamadas:</p>
+<ol class="arabic simple">
+<li><p>Se não existirem chamadas, o texto é a resposta final e o ciclo termina.</p></li>
+<li><p>Se existirem, o turno do modelo é adicionado ao histórico, cada chamada é executada com <code class="docutils literal notranslate"><span class="pre">run_tool</span></code>, e o resultado de cada uma é
+adicionado como uma mensagem <code class="docutils literal notranslate"><span class="pre">tool</span></code>. Segue-se uma nova ronda, em que o modelo vê os resultados.</p></li>
+</ol>
+<p>O número de rondas deve ser limitado (por exemplo a 6), para que um modelo confuso não fique em ciclo. O ciclo completo é:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">transformers</span><span class="w"> </span><span class="kn">import</span> <span class="n">AutoModelForCausalLM</span><span class="p">,</span> <span class="n">AutoTokenizer</span>
+
+<span class="n">MODEL</span> <span class="o">=</span> <span class="s2">"AMALIA"</span> <span class="c1">#TODO pôr o modelo atualizado</span>
+<span class="n">tokenizer</span> <span class="o">=</span> <span class="n">AutoTokenizer</span><span class="o">.</span><span class="n">from_pretrained</span><span class="p">(</span><span class="n">MODEL</span><span class="p">)</span>
+<span class="n">model</span> <span class="o">=</span> <span class="n">AutoModelForCausalLM</span><span class="o">.</span><span class="n">from_pretrained</span><span class="p">(</span><span class="n">MODEL</span><span class="p">,</span> <span class="n">torch_dtype</span><span class="o">=</span><span class="s2">"auto"</span><span class="p">,</span> <span class="n">device_map</span><span class="o">=</span><span class="s2">"auto"</span><span class="p">)</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">generate</span><span class="p">(</span><span class="n">messages</span><span class="p">):</span>
+    <span class="n">prompt</span> <span class="o">=</span> <span class="n">tokenizer</span><span class="o">.</span><span class="n">apply_chat_template</span><span class="p">(</span><span class="n">messages</span><span class="p">,</span> <span class="n">tools</span><span class="o">=</span><span class="n">TOOLS</span><span class="p">,</span> <span class="n">add_generation_prompt</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">tokenize</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+    <span class="n">inputs</span> <span class="o">=</span> <span class="n">tokenizer</span><span class="p">(</span><span class="n">prompt</span><span class="p">,</span> <span class="n">return_tensors</span><span class="o">=</span><span class="s2">"pt"</span><span class="p">)</span><span class="o">.</span><span class="n">to</span><span class="p">(</span><span class="n">model</span><span class="o">.</span><span class="n">device</span><span class="p">)</span>
+    <span class="n">output</span> <span class="o">=</span> <span class="n">model</span><span class="o">.</span><span class="n">generate</span><span class="p">(</span><span class="o">**</span><span class="n">inputs</span><span class="p">,</span> <span class="n">max_new_tokens</span><span class="o">=</span><span class="mi">1024</span><span class="p">,</span> <span class="n">do_sample</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+    <span class="n">text</span> <span class="o">=</span> <span class="n">tokenizer</span><span class="o">.</span><span class="n">decode</span><span class="p">(</span><span class="n">output</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="n">inputs</span><span class="p">[</span><span class="s2">"input_ids"</span><span class="p">]</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">1</span><span class="p">]:],</span> <span class="n">skip_special_tokens</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">text</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="n">tokenizer</span><span class="o">.</span><span class="n">eos_token</span> <span class="ow">or</span> <span class="s2">""</span><span class="p">,</span> <span class="s2">""</span><span class="p">)</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s2">"&lt;|im_end|&gt;"</span><span class="p">,</span> <span class="s2">""</span><span class="p">)</span><span class="o">.</span><span class="n">strip</span><span class="p">()</span>
+
+<span class="n">messages</span> <span class="o">=</span> <span class="p">[{</span><span class="s2">"role"</span><span class="p">:</span> <span class="s2">"user"</span><span class="p">,</span> <span class="s2">"content"</span><span class="p">:</span> <span class="s2">"Quem é o atual presidente da Câmara Municipal de Lisboa?"</span><span class="p">}]</span>
+
+<span class="k">for</span> <span class="n">step</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">6</span><span class="p">):</span>
+    <span class="n">text</span> <span class="o">=</span> <span class="n">generate</span><span class="p">(</span><span class="n">messages</span><span class="p">)</span>
+    <span class="n">calls</span><span class="p">,</span> <span class="n">content</span> <span class="o">=</span> <span class="n">parse_tool_calls</span><span class="p">(</span><span class="n">text</span><span class="p">)</span>
+
+    <span class="k">if</span> <span class="ow">not</span> <span class="n">calls</span><span class="p">:</span>                          <span class="c1"># nenhuma ferramenta pedida: resposta final</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"AMALIA:"</span><span class="p">,</span> <span class="n">text</span><span class="p">)</span>
+        <span class="k">break</span>
+
+    <span class="n">messages</span><span class="o">.</span><span class="n">append</span><span class="p">({</span><span class="s2">"role"</span><span class="p">:</span> <span class="s2">"assistant"</span><span class="p">,</span> <span class="s2">"content"</span><span class="p">:</span> <span class="n">content</span><span class="p">,</span>
+                     <span class="s2">"tool_calls"</span><span class="p">:</span> <span class="p">[{</span><span class="s2">"type"</span><span class="p">:</span> <span class="s2">"function"</span><span class="p">,</span> <span class="s2">"function"</span><span class="p">:</span> <span class="n">c</span><span class="p">}</span> <span class="k">for</span> <span class="n">c</span> <span class="ow">in</span> <span class="n">calls</span><span class="p">]})</span>
+    <span class="k">for</span> <span class="n">call</span> <span class="ow">in</span> <span class="n">calls</span><span class="p">:</span>
+        <span class="n">result</span> <span class="o">=</span> <span class="n">run_tool</span><span class="p">(</span><span class="n">call</span><span class="p">[</span><span class="s2">"name"</span><span class="p">],</span> <span class="n">call</span><span class="p">[</span><span class="s2">"arguments"</span><span class="p">])</span>
+        <span class="n">messages</span><span class="o">.</span><span class="n">append</span><span class="p">({</span><span class="s2">"role"</span><span class="p">:</span> <span class="s2">"tool"</span><span class="p">,</span> <span class="s2">"name"</span><span class="p">:</span> <span class="n">call</span><span class="p">[</span><span class="s2">"name"</span><span class="p">],</span> <span class="s2">"content"</span><span class="p">:</span> <span class="n">result</span><span class="p">})</span>
+</pre></div>
+</div>
+<p>Um exemplo de execução (abreviado) é:</p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>[tool] web_search({'query': 'presidente câmara municipal lisboa', 'max_results': '5'})
+  -&gt; Carlos Moedas - Wikipedia
+     [...]
+     URL: https://en.wikipedia.org/wiki/Carlos_Moedas
+
+AMALIA: O atual presidente da Câmara Municipal de Lisboa é **Carlos Moedas**. Ele exerce o cargo desde 2021, tendo sido reeleito em 2025.
+
+**Fonte:** [Carlos Moedas - Wikipedia](https://en.wikipedia.org/wiki/Carlos_Moedas).
+</pre></div>
+</div>
+<p>Sem a ferramenta, o modelo responderia apenas com base nos seus dados de treino, que podem estar desatualizados.</p>
+</section>
+<section id="ligar-o-rag-como-ferramenta">
+<h2>Ligar o RAG como Ferramenta<a class="headerlink" href="#ligar-o-rag-como-ferramenta" title="Link to this heading">#</a></h2>
+<p>No ciclo de ferramentas, o RAG (ver <a class="reference internal" href="rag.html"><span class="doc">Construir Aplicações RAG</span></a>) é apenas mais uma ferramenta. O modelo escolhe as palavras-chave, a aplicação pesquisa na base de dados,
+os excertos regressam como resultado da ferramenta, e o modelo responde com base neles, citando a fonte.</p>
+<p>Para isso, basta definir uma ferramenta <code class="docutils literal notranslate"><span class="pre">search_docs</span></code> cuja função faz a pesquisa no OpenSearch (por exemplo a indicada em <a class="reference internal" href="rag.html"><span class="doc">Construir Aplicações RAG</span></a>)
+e devolve os excertos como texto, e registá-la como as anteriores:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">SEARCH_DOCS</span> <span class="o">=</span> <span class="p">{</span>
+    <span class="s2">"type"</span><span class="p">:</span> <span class="s2">"function"</span><span class="p">,</span>
+    <span class="s2">"function"</span><span class="p">:</span> <span class="p">{</span>
+        <span class="s2">"name"</span><span class="p">:</span> <span class="s2">"search_docs"</span><span class="p">,</span>
+        <span class="s2">"description"</span><span class="p">:</span> <span class="s2">"Search the company's internal documents (policies, procedures). Use it for any question about how things work inside the company. Answer only from the passages and cite the URL."</span><span class="p">,</span>
+        <span class="s2">"parameters"</span><span class="p">:</span> <span class="p">{</span>
+            <span class="s2">"type"</span><span class="p">:</span> <span class="s2">"object"</span><span class="p">,</span>
+            <span class="s2">"properties"</span><span class="p">:</span> <span class="p">{</span>
+                <span class="s2">"query"</span><span class="p">:</span> <span class="p">{</span><span class="s2">"type"</span><span class="p">:</span> <span class="s2">"string"</span><span class="p">,</span> <span class="s2">"description"</span><span class="p">:</span> <span class="s2">"A few keywords in Portuguese (e.g. 'dias de férias'), not the whole question."</span><span class="p">},</span>
+                <span class="s2">"k"</span><span class="p">:</span> <span class="p">{</span><span class="s2">"type"</span><span class="p">:</span> <span class="s2">"integer"</span><span class="p">,</span> <span class="s2">"description"</span><span class="p">:</span> <span class="s2">"How many passages to return (1-10). Default 3."</span><span class="p">},</span>
+            <span class="p">},</span>
+            <span class="s2">"required"</span><span class="p">:</span> <span class="p">[</span><span class="s2">"query"</span><span class="p">],</span>
+        <span class="p">},</span>
+    <span class="p">},</span>
+<span class="p">}</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">search_docs</span><span class="p">(</span><span class="n">query</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">k</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">3</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span><span class="p">:</span>
+    <span class="n">body</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"size"</span><span class="p">:</span> <span class="nb">int</span><span class="p">(</span><span class="n">k</span><span class="p">),</span> <span class="s2">"_source"</span><span class="p">:</span> <span class="p">[</span><span class="s2">"title"</span><span class="p">,</span> <span class="s2">"text"</span><span class="p">,</span> <span class="s2">"url"</span><span class="p">],</span>
+            <span class="s2">"query"</span><span class="p">:</span> <span class="p">{</span><span class="s2">"multi_match"</span><span class="p">:</span> <span class="p">{</span><span class="s2">"query"</span><span class="p">:</span> <span class="n">query</span><span class="p">,</span> <span class="s2">"fields"</span><span class="p">:</span> <span class="p">[</span><span class="s2">"title^2"</span><span class="p">,</span> <span class="s2">"text"</span><span class="p">]}}}</span>
+    <span class="n">hits</span> <span class="o">=</span> <span class="n">client</span><span class="o">.</span><span class="n">search</span><span class="p">(</span><span class="n">index</span><span class="o">=</span><span class="s2">"amalia_tutorial"</span><span class="p">,</span> <span class="n">body</span><span class="o">=</span><span class="n">body</span><span class="p">)[</span><span class="s2">"hits"</span><span class="p">][</span><span class="s2">"hits"</span><span class="p">]</span>   <span class="c1"># client: OpenSearch(...)</span>
+    <span class="k">return</span> <span class="s2">"</span><span class="se">\n</span><span class="s2">"</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">h</span><span class="p">[</span><span class="s1">'_source'</span><span class="p">][</span><span class="s1">'title'</span><span class="p">]</span><span class="si">}</span><span class="se">\n</span><span class="si">{</span><span class="n">h</span><span class="p">[</span><span class="s1">'_source'</span><span class="p">][</span><span class="s1">'text'</span><span class="p">]</span><span class="si">}</span><span class="se">\n</span><span class="s2">URL: </span><span class="si">{</span><span class="n">h</span><span class="p">[</span><span class="s1">'_source'</span><span class="p">][</span><span class="s1">'url'</span><span class="p">]</span><span class="si">}</span><span class="s2">"</span> <span class="k">for</span> <span class="n">h</span> <span class="ow">in</span> <span class="n">hits</span><span class="p">)</span>
+
+<span class="n">TOOLS</span> <span class="o">=</span> <span class="p">[</span><span class="n">SEARCH_DOCS</span><span class="p">]</span>
+<span class="n">REGISTRY</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"search_docs"</span><span class="p">:</span> <span class="n">search_docs</span><span class="p">}</span>
+</pre></div>
+</div>
+<p>O índice está fixo no código: o modelo escolhe palavras e não índices. Com o ciclo da secção anterior, a pergunta
+“Quantos dias de férias tenho por ano e com que antecedência tenho de pedir?” resulta em:</p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>[tool] search_docs({'query': 'férias', 'k': '5'})
+  -&gt; Dias de férias
+     Cada colaborador tem direito a 22 dias úteis de férias por ano. O pedido deve ser feito no portal de recursos humanos com, pelo menos, 15 dias de antecedência.
+     URL: https://intranet.exemplo.pt/politicas/ferias
+
+AMALIA: Tens direito a 22 dias úteis de férias por ano. O pedido deve ser feito no portal de recursos humanos com, pelo menos, 15 dias de antecedência.
+
+Referência: https://intranet.exemplo.pt/politicas/ferias
+</pre></div>
+</div>
+</section>
+<section id="ligar-a-uma-base-de-dados">
+<h2>Ligar a uma Base de Dados<a class="headerlink" href="#ligar-a-uma-base-de-dados" title="Link to this heading">#</a></h2>
+<p>O modelo pode também consultar uma base de dados, com o mesmo padrão. Bastam duas ferramentas: <code class="docutils literal notranslate"><span class="pre">describe_database()</span></code>, que lista as tabelas e colunas
+para o modelo saber o que pode perguntar, e <code class="docutils literal notranslate"><span class="pre">run_query(sql)</span></code>, que executa um <code class="docutils literal notranslate"><span class="pre">SELECT</span></code> e devolve as linhas como texto. As suas definições são
+registadas como as anteriores:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">RUN_QUERY</span> <span class="o">=</span> <span class="p">{</span>
+    <span class="s2">"type"</span><span class="p">:</span> <span class="s2">"function"</span><span class="p">,</span>
+    <span class="s2">"function"</span><span class="p">:</span> <span class="p">{</span>
+        <span class="s2">"name"</span><span class="p">:</span> <span class="s2">"run_query"</span><span class="p">,</span>
+        <span class="s2">"description"</span><span class="p">:</span> <span class="s2">"Run ONE read-only SQL SELECT query (SQLite dialect) and return the rows. At most 50 rows are returned."</span><span class="p">,</span>
+        <span class="s2">"parameters"</span><span class="p">:</span> <span class="p">{</span>
+            <span class="s2">"type"</span><span class="p">:</span> <span class="s2">"object"</span><span class="p">,</span>
+            <span class="s2">"properties"</span><span class="p">:</span> <span class="p">{</span><span class="s2">"sql"</span><span class="p">:</span> <span class="p">{</span><span class="s2">"type"</span><span class="p">:</span> <span class="s2">"string"</span><span class="p">,</span> <span class="s2">"description"</span><span class="p">:</span> <span class="s2">"A single SELECT statement."</span><span class="p">}},</span>
+            <span class="s2">"required"</span><span class="p">:</span> <span class="p">[</span><span class="s2">"sql"</span><span class="p">],</span>
+        <span class="p">},</span>
+    <span class="p">},</span>
+<span class="p">}</span>
+<span class="n">DESCRIBE_DATABASE</span> <span class="o">=</span> <span class="p">{</span>
+    <span class="s2">"type"</span><span class="p">:</span> <span class="s2">"function"</span><span class="p">,</span>
+    <span class="s2">"function"</span><span class="p">:</span> <span class="p">{</span>
+        <span class="s2">"name"</span><span class="p">:</span> <span class="s2">"describe_database"</span><span class="p">,</span>
+        <span class="s2">"description"</span><span class="p">:</span> <span class="s2">"List the tables of the database with their columns. Call this first, before writing any SQL."</span><span class="p">,</span>
+        <span class="s2">"parameters"</span><span class="p">:</span> <span class="p">{</span><span class="s2">"type"</span><span class="p">:</span> <span class="s2">"object"</span><span class="p">,</span> <span class="s2">"properties"</span><span class="p">:</span> <span class="p">{},</span> <span class="s2">"required"</span><span class="p">:</span> <span class="p">[]},</span>
+    <span class="p">},</span>
+<span class="p">}</span>
+
+<span class="n">TOOLS</span> <span class="o">=</span> <span class="p">[</span><span class="n">DESCRIBE_DATABASE</span><span class="p">,</span> <span class="n">RUN_QUERY</span><span class="p">]</span>
+<span class="n">REGISTRY</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"describe_database"</span><span class="p">:</span> <span class="n">describe_database</span><span class="p">,</span> <span class="s2">"run_query"</span><span class="p">:</span> <span class="n">run_query</span><span class="p">}</span>
+</pre></div>
+</div>
+<p>Como é o modelo que escreve o SQL, os dados devem ser protegidos pelo código e nunca pela <em>prompt</em>: a função <code class="docutils literal notranslate"><span class="pre">run_query</span></code> deve abrir a base de dados
+apenas em modo de leitura, aceitar só instruções <code class="docutils literal notranslate"><span class="pre">SELECT</span></code>, limitar o número de linhas devolvidas e devolver os erros como texto.
+Assim, quando o modelo usa uma coluna inexistente, recebe <code class="docutils literal notranslate"><span class="pre">error:</span> <span class="pre">no</span> <span class="pre">such</span> <span class="pre">column:</span> <span class="pre">city</span></code> e tenta de novo na ronda seguinte.</p>
+<p>Para a pergunta “Quantas encomendas fez cada cidade, e qual foi o valor total em Lisboa?”, o modelo começou por ler o esquema
+e depois juntou as duas tabelas para responder:</p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>[tool] describe_database({})
+  -&gt; CREATE TABLE customers (id INTEGER PRIMARY KEY, name TEXT, city TEXT)
+     CREATE TABLE orders (id INTEGER PRIMARY KEY, customer_id INTEGER REFERENCES customers(id), total REAL, date TEXT)
+
+[tool] run_query({'sql': 'SELECT c.city, COUNT(o.id) FROM customers c JOIN orders o ON c.id = o.customer_id GROUP BY c.city'})
+  -&gt; Lisboa | 5 / Porto | 2 / Coimbra | 1
+
+AMALIA: Número de encomendas por cidade: Lisboa: 5 / Porto: 2 / Coimbra: 1
+Valor total das encomendas em Lisboa: 510,49€
+</pre></div>
+</div>
+</section>
+<section id="mcp-ferramentas-noutros-programas">
+<h2>MCP: Ferramentas Noutros Programas<a class="headerlink" href="#mcp-ferramentas-noutros-programas" title="Link to this heading">#</a></h2>
+<p>O <strong>MCP</strong> (<em>Model Context Protocol</em>)
+é um padrão para mover as ferramentas <em>para fora</em> da aplicação, composto por: um <strong>servidor</strong> que oferece as ferramentas, e um <strong>cliente</strong>
+(a aplicação) que pede a lista de ferramentas e chama-as. A vantagem é a reutilização: o mesmo servidor funciona com qualquer cliente MCP,
+e a aplicação ganha novas ferramentas sem escrever definições nem implementações.</p>
+<p>Com a biblioteca Python <code class="docutils literal notranslate"><span class="pre">mcp</span></code>, um servidor é uma função com uma <em>docstring</em>: a definição (JSON Schema) é construída a partir da
+assinatura da função e da sua descrição.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">datetime</span><span class="w"> </span><span class="kn">import</span> <span class="n">datetime</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">zoneinfo</span><span class="w"> </span><span class="kn">import</span> <span class="n">ZoneInfo</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">mcp.server.mcpserver</span><span class="w"> </span><span class="kn">import</span> <span class="n">MCPServer</span>
+
+<span class="n">server</span> <span class="o">=</span> <span class="n">MCPServer</span><span class="p">(</span><span class="s2">"clock"</span><span class="p">)</span>
+
+<span class="nd">@server</span><span class="o">.</span><span class="n">tool</span><span class="p">()</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">get_current_time</span><span class="p">(</span><span class="n">timezone</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">"Europe/Lisbon"</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Current date and time. Use it whenever the answer depends on today's date."""</span>
+    <span class="k">return</span> <span class="n">datetime</span><span class="o">.</span><span class="n">now</span><span class="p">(</span><span class="n">ZoneInfo</span><span class="p">(</span><span class="n">timezone</span><span class="p">))</span><span class="o">.</span><span class="n">isoformat</span><span class="p">(</span><span class="n">timespec</span><span class="o">=</span><span class="s2">"seconds"</span><span class="p">)</span>
+
+<span class="n">server</span><span class="o">.</span><span class="n">run</span><span class="p">()</span>  <span class="c1"># comunica por MCP através de stdin/stdout</span>
+</pre></div>
+</div>
+<p>Do lado da aplicação, o cliente arranca o servidor, pede-lhe a lista de ferramentas e converte-a para o formato de <code class="docutils literal notranslate"><span class="pre">TOOLS</span></code>.
+Para chamar uma ferramenta, envia o pedido ao servidor. Um cliente mínimo é:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">sys</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">mcp</span><span class="w"> </span><span class="kn">import</span> <span class="n">ClientSession</span><span class="p">,</span> <span class="n">StdioServerParameters</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">mcp.client.stdio</span><span class="w"> </span><span class="kn">import</span> <span class="n">stdio_client</span>
+
+<span class="n">server_params</span> <span class="o">=</span> <span class="n">StdioServerParameters</span><span class="p">(</span><span class="n">command</span><span class="o">=</span><span class="n">sys</span><span class="o">.</span><span class="n">executable</span><span class="p">,</span> <span class="n">args</span><span class="o">=</span><span class="p">[</span><span class="s2">"clock_server.py"</span><span class="p">])</span>
+
+<span class="k">async</span> <span class="k">with</span> <span class="n">stdio_client</span><span class="p">(</span><span class="n">server_params</span><span class="p">)</span> <span class="k">as</span> <span class="p">(</span><span class="n">read</span><span class="p">,</span> <span class="n">write</span><span class="p">):</span>
+    <span class="k">async</span> <span class="k">with</span> <span class="n">ClientSession</span><span class="p">(</span><span class="n">read</span><span class="p">,</span> <span class="n">write</span><span class="p">)</span> <span class="k">as</span> <span class="n">session</span><span class="p">:</span>
+        <span class="k">await</span> <span class="n">session</span><span class="o">.</span><span class="n">initialize</span><span class="p">()</span>
+
+        <span class="c1"># as ferramentas do servidor, no formato de TOOLS</span>
+        <span class="n">TOOLS</span> <span class="o">=</span> <span class="p">[{</span><span class="s2">"type"</span><span class="p">:</span> <span class="s2">"function"</span><span class="p">,</span> <span class="s2">"function"</span><span class="p">:</span> <span class="p">{</span><span class="s2">"name"</span><span class="p">:</span> <span class="n">t</span><span class="o">.</span><span class="n">name</span><span class="p">,</span> <span class="s2">"description"</span><span class="p">:</span> <span class="n">t</span><span class="o">.</span><span class="n">description</span><span class="p">,</span> <span class="s2">"parameters"</span><span class="p">:</span> <span class="n">t</span><span class="o">.</span><span class="n">input_schema</span><span class="p">}}</span>
+                 <span class="k">for</span> <span class="n">t</span> <span class="ow">in</span> <span class="p">(</span><span class="k">await</span> <span class="n">session</span><span class="o">.</span><span class="n">list_tools</span><span class="p">())</span><span class="o">.</span><span class="n">tools</span><span class="p">]</span>
+
+        <span class="c1"># no ciclo, run_tool(...) passa a ser uma chamada ao servidor</span>
+        <span class="n">result</span> <span class="o">=</span> <span class="k">await</span> <span class="n">session</span><span class="o">.</span><span class="n">call_tool</span><span class="p">(</span><span class="n">call</span><span class="p">[</span><span class="s2">"name"</span><span class="p">],</span> <span class="n">call</span><span class="p">[</span><span class="s2">"arguments"</span><span class="p">])</span>
+        <span class="n">text</span> <span class="o">=</span> <span class="s2">"</span><span class="se">\n</span><span class="s2">"</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">c</span><span class="o">.</span><span class="n">text</span> <span class="k">for</span> <span class="n">c</span> <span class="ow">in</span> <span class="n">result</span><span class="o">.</span><span class="n">content</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>Os argumentos escritos pelo modelo são texto, mas os servidores validam-nos contra o esquema, pelo que o cliente deve converter
+primeiro os valores para o tipo indicado (<code class="docutils literal notranslate"><span class="pre">&quot;3&quot;</span></code> para <code class="docutils literal notranslate"><span class="pre">3</span></code>). Para usar vários servidores, o cliente guarda quem é o dono de cada ferramenta
+e encaminha cada chamada para o servidor correto: <strong>adicionar um servidor é adicionar uma linha</strong>, e o modelo passa a ter as suas ferramentas.
+Qualquer função das secções anteriores, como as da base de dados, pode tornar-se um servidor da mesma forma.</p>
+<p>O ciclo é o mesmo da secção anterior, e o modelo não consegue distinguir onde vive cada ferramenta. Como exemplo, com um servidor de relógio e um da
+base de dados, a pergunta “Há quantos dias foi feita a última encomenda?” precisa de ambos: a data está na base de dados e a data de hoje só é conhecida pelo relógio.</p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>[tool] run_query({'sql': 'SELECT MAX(date) AS last_order_date FROM orders;'})
+  -&gt; last_order_date
+     2026-12-08
+
+[tool] get_current_time({'timezone': 'Europe/Lisbon'})
+  -&gt; 2026-12-11T12:55:06+00:00
+
+AMALIA: A última encomenda foi feita a 8 de dezembro de 2026.
+Para confirmar, desde essa data até hoje (11 de dezembro de 2026) passaram **3 dias**.
+</pre></div>
+</div>
+</section>
+</section>
+
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="rag.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Construir Aplicações RAG</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="model_card.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Ficha do Modelo</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#definir-as-ferramentas">Definir as Ferramentas</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#o-ciclo-de-chamadas">O Ciclo de Chamadas</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ligar-o-rag-como-ferramenta">Ligar o RAG como Ferramenta</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ligar-a-uma-base-de-dados">Ligar a uma Base de Dados</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#mcp-ferramentas-noutros-programas">MCP: Ferramentas Noutros Programas</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+<div class="extra_footer">
+  <div>AMALIA: Assistente Multimodal Automático de Linguagem com IA<br>Todos os materiais estão disponíveis de acordo com a licença Apache 2.0</div>
+</div>
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="_static/scripts/bootstrap.js?digest=90905a2f556bf617f1a9"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=90905a2f556bf617f1a9"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

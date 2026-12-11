@@ -21,6 +21,7 @@ Tabela de Conteúdos
 
    intro
    rag
+   tools
    model_card
    multimodal_model_card
 
